@@ -32,7 +32,13 @@ def guide(d):
 
 def clear():
     st.session_state.pop("result", None)
+    st.session_state.pop("photo_bytes", None)
     st.session_state.generation += 1
+
+def capture(widget_key):
+    image = st.session_state.get(widget_key)
+    st.session_state.pop("result", None)
+    st.session_state.photo_bytes = image.getvalue() if image else None
 
 st.session_state.setdefault("generation", 0)
 scan, library, research = st.tabs([t[k] for k in ("scan","library","research")])
@@ -41,7 +47,10 @@ with scan:
     with left:
         crop = st.selectbox(t["crops"], ["Auto","Cotton","Soybean"], format_func=t.get, key="crop")
         method = st.radio(t["scan"], ["upload","camera","field"], format_func=t.get,
-                          horizontal=True, key="method", on_change=clear)
+                          horizontal=True, key="method")
+        if st.session_state.get("previous_method") != method:
+            clear()
+            st.session_state.previous_method = method
         data = None
         if method == "field":
             soy = crop == "Soybean"
@@ -51,10 +60,13 @@ with scan:
             st.caption(f"[{author}](https://commons.wikimedia.org/wiki/File:{name}.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)")
         else:
             widget_key = method + str(st.session_state.generation)
-            image = (st.camera_input(t["camera"], key=widget_key) if method == "camera"
-                     else st.file_uploader(t["upload"], type=["jpg","jpeg","png","webp"], key=widget_key))
-            if image is not None:
-                data = image.getvalue()
+            options = dict(key=widget_key, on_change=capture, args=(widget_key,), label_visibility="collapsed")
+            st.caption(t[method])
+            if method == "camera":
+                st.camera_input("Camera", **options)
+            else:
+                st.file_uploader("Upload", type=["jpg","jpeg","png","webp"], **options)
+            data = st.session_state.get("photo_bytes")
         if data:
             try:
                 from utils.predict import decode
