@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: agrisense
+    runtime: python
+    plan: free
+    autoDeployTrigger: checksPass
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn backend.main:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /health
+    envVars:
+      - key: AGRISENSE_MODE
+        value: demo
