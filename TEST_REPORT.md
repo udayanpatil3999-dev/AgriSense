@@ -5,7 +5,7 @@
 - https://agrisense-research.streamlit.app/ · Streamlit Community Cloud, GitHub main, streamlit/app.py, Python 3.14.11 at initial deployment. Uses streamlit/requirements.txt and shared inference code.
 
 ## Executed tests
-Windows Python 3.10.8, pytest with Streamlit installed, 15 passed and one optional TorchScript test skipped because torch is absent. JavaScript syntax passed. Run python -m pytest -q and node --check frontend/app.js.
+Windows Python 3.10.8, pytest with Streamlit installed, 19 passed and one optional TorchScript test skipped because torch is absent. JavaScript syntax passed. Run python -m pytest -q and node --check frontend/app.js.
 
 Edge Playwright tests (pip install playwright with Edge installed)
 - Set SITE to the Render origin and run python tests/browser.py for signed-out demo scan, navigation, JSON download, language changes, filters, manual connections and history. Without SITE this targets local servers on 8011 and 8511 and submits test feedback.
@@ -16,3 +16,5 @@ Edge Playwright tests (pip install playwright with Edge installed)
 ## Limitations
 No actual camera capture or physical phone testing. Model training, production weights, Grad-CAM accuracy, field accuracy, clinical-style severity estimates and agricultural content approval are out of scope for these demo checks. No datasets or model weights were downloaded.
 
+
+Multipage revision tested locally with Edge on desktop and at 375px. Both crop profile buttons preselected the correct scanner crop. Catalogue file changes invalidate cached records.

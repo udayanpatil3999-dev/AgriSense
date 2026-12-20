@@ -42,7 +42,7 @@ with sync_playwright() as pw:
     print("Live QA passed")
     quit()
  p.goto("http://127.0.0.1:8511")
- p.get_by_text("Scan a leaf",exact=True).first.wait_for(timeout=15000)
+ p.get_by_text("Two crops in focus",exact=True).first.wait_for(timeout=15000)
  assert not errors,errors
  print("Browser smoke passed")
 

@@ -13,3 +13,4 @@
 - [ ] Physical device camera QA, full accessibility audit and cross-browser validation
 - [ ] Run training and evaluate real weights, calibration, Grad-CAM and field performance only with later authorization
 - [ ] Keep severity disabled until validated segmentation is available
+- [x] Branded multipage Streamlit frontend with crop profiles, report flow and mobile navigation

@@ -62,5 +62,20 @@
   "companion": "Open research app ↗",
   "compare": "Compare with",
   "agent": "Possible agent or group",
-  "Oomycete": "Oomycete"
+  "Oomycete": "Oomycete",
+  "home": "Home",
+  "intro": "Explore cotton and soybean leaf symptoms, compare similar conditions and try a sample scan.",
+  "focus": "Two crops in focus",
+  "open": "Explore",
+  "how": "From a photo to a field check",
+  "one": "Photograph one leaf in daylight. Keep the affected area in focus.",
+  "two": "Choose a crop and check the image quality before reading the result.",
+  "three": "Compare visible signs with the guide. Ask an agricultural expert to confirm the cause.",
+  "entries": "guide entries",
+  "region": "India",
+  "about": "About AgriSense",
+  "production": "Production",
+  "demoTag": "Educational demo",
+  "varieties": "Variety examples",
+  "sources": "Photo credits"
 }

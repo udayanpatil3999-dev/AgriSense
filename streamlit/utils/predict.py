@@ -10,8 +10,11 @@ MAX_BYTES=10*1024*1024
 MAX_PIXELS=25_000_000
 Image.MAX_IMAGE_PIXELS=MAX_PIXELS
 
-@lru_cache(maxsize=1)
 def diseases():
+    return _catalogue(DATA.stat().st_mtime_ns)
+
+@lru_cache(maxsize=1)
+def _catalogue(modified_ns):
     return json.loads(DATA.read_text(encoding='utf-8'))
 
 def fnv1a(raw:bytes)->int:

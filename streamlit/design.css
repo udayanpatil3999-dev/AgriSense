@@ -1,0 +1,52 @@
+[data-testid=stAppViewContainer]{background:#f5f6ef;color:#183825}
+[data-testid=stMainBlockContainer]{max-width:1310px;padding:4rem 4% 2rem}
+.st-key-mast{padding:12px 0 18px}
+.st-key-mast>[data-testid=stHorizontalBlock]{justify-content:space-between}
+.brand,.endmark{display:flex;align-items:center;gap:8px;color:#184d2b;font-size:26px;font-weight:750;letter-spacing:-1px}
+.st-key-mast a{border-radius:22px!important}
+.st-key-mast a[aria-current=page],.st-key-mast a:hover{background:#deebd9!important}
+.landscape,.crop-card{background-position:center;background-size:cover;border-radius:26px;color:#fff;overflow:hidden}
+.landscape{padding:clamp(30px,5vw,74px);background-size:cover,70% auto;background-position:center,right 41%;background-repeat:no-repeat;background-color:#103f27}
+.landscape h1,.crop-card h3,.section-title{font-family:Inter,Arial,sans-serif;font-weight:500;letter-spacing:-.047em;line-height:1.08}
+.landscape h1{font-size:clamp(40px,5.5vw,80px);max-width:56%;padding:26px 0 18px;color:white;text-wrap:balance}
+.landscape p{max-width:45%;font-size:17px;color:#edfae8;line-height:1.6;margin:0}
+.eyebrow{color:#daf6ae;font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase}
+.st-key-hero,.st-key-journey,.st-key-cardCotton,.st-key-cardSoybean{position:relative}
+:is(.st-key-hero,.st-key-journey) .landscape{padding-bottom:128px}
+:is(.st-key-hero,.st-key-journey) [data-testid=stPageLink]{position:absolute;bottom:48px;left:clamp(30px,5vw,74px);width:max-content;z-index:1}
+:is(.st-key-hero,.st-key-journey) a{background:#d4fa87!important;color:#113e28!important;padding:13px 24px!important;border-radius:32px!important;font-weight:600}
+.section-title{color:#163e26;font-size:clamp(32px,3.5vw,48px);padding:28px 0 12px}
+.crop-card{height:315px;display:flex;flex-direction:column;align-items:start;justify-content:end;padding:30px}
+.crop-card h3{font-size:42px;color:white;padding:0 0 6px}
+.count{margin-bottom:auto;background:#123c2bd9;border:1px solid #ffffff55;border-radius:30px;padding:7px 14px;font-size:13px}
+:is(.st-key-cardCotton,.st-key-cardSoybean) a{color:#1f4d2b!important;font-weight:600}
+.step{background:#e5efdc;border-radius:20px;padding:24px;min-height:176px}
+.step b{background:#267538;color:white;padding:9px;border-radius:50%;display:inline-block}
+.step p{font-size:17px;margin:18px 0 0}
+.st-key-journey{margin-top:30px}
+.st-key-journey h1{font-size:46px}
+.endmark{background:#153f27;color:white;margin-top:36px;padding:24px 30px;border-radius:20px;justify-content:space-between;flex-wrap:wrap}
+.endmark span{font-size:14px;letter-spacing:0}
+[data-testid=stExpander] details{background:white;border-radius:16px}
+[data-testid=stMetric]{background:#e5efdc;border-radius:20px;padding:22px}
+@media(max-width:760px){
+[data-testid=stMainBlockContainer]{padding:3.5rem 16px 18px}
+.landscape{background-size:cover,cover;background-position:center;background-blend-mode:normal,multiply;background-color:#739578;padding:28px 22px}
+.landscape p,.landscape h1{max-width:100%}
+.landscape h1{font-size:40px}
+.crop-card{height:242px}
+.st-key-mast a p{font-size:14px}
+.st-key-mast a{padding:6px!important}
+.step{min-height:auto}
+}
+.landscape h1,.section-title,.crop-card h3{margin:0!important}
+.sprout{display:inline-block;color:#25783b;transform:rotate(-25deg);font-size:37px;line-height:1}
+.st-key-mast [data-testid=stHorizontalBlock]{align-items:center}
+.st-key-mast .st-key-navigation{margin:auto}
+@media(max-width:760px){.st-key-mast .st-key-navigation{order:3;width:100%!important}.st-key-mast [data-testid=stHorizontalBlock]{justify-content:space-between}.st-key-mast{padding:4px 0}.st-key-mast .st-key-navigation [data-testid=stHorizontalBlock]{justify-content:center;gap:3px}}
+.st-key-mast{justify-content:space-between!important}
+@media(max-width:760px){
+ .st-key-mast>div:has(>.st-key-navigation){order:3;width:100%!important;flex-basis:100%!important}
+ .st-key-mast .st-key-navigation{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr));gap:3px!important;justify-items:center}
+ .brand{font-size:22px}
+}
