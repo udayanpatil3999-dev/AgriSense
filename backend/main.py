@@ -8,6 +8,7 @@ from pydantic import BaseModel,Field
 from starlette.concurrency import run_in_threadpool
 ROOT=Path(__file__).resolve().parents[1];sys.path.insert(0,str(ROOT/'streamlit'))
 from utils.predict import predict,mode,diseases,model_inventory,decode,quality,MAX_BYTES
+from . import schemas
 app=FastAPI(title='AgriSense API',version='1.0.0')
 origins=os.getenv('AGRISENSE_CORS','http://localhost:8000,http://127.0.0.1:8000,http://localhost:8080,http://127.0.0.1:8080').split(',')
 app.add_middleware(CORSMiddleware,allow_origins=[o.strip() for o in origins if o.strip()],allow_methods=['GET','POST'],allow_headers=['Content-Type'],allow_credentials=False)
@@ -15,27 +16,27 @@ async def read_image(image):
     raw=await image.read(MAX_BYTES+1);await image.close()
     if len(raw)>MAX_BYTES: raise HTTPException(413,'Image exceeds 10 MB.')
     return raw
-@app.get('/health')
+@app.get('/health',response_model=schemas.Health,response_model_exclude_unset=True)
 def health():
     try: models=model_inventory();return {'status':'ok','mode':mode(),'model_count':len(models)}
     except Exception: logging.exception('Model registry unavailable');raise HTTPException(503,'Model registry is unavailable. Check server logs.')
-@app.get('/models')
+@app.get('/models',response_model=schemas.Inventory,response_model_exclude_unset=True)
 def models():
     try:return {'mode':mode(),'models':model_inventory()}
     except Exception: logging.exception('Registry error');raise HTTPException(503,'Model registry unavailable.')
-@app.get('/diseases')
+@app.get('/diseases',response_model=list[schemas.Condition],response_model_exclude_unset=True)
 def library():return diseases()
-@app.get('/treatment/{disease_id}')
+@app.get('/treatment/{disease_id}',response_model=schemas.Condition,response_model_exclude_unset=True)
 def treatment(disease_id:str):
     for d in diseases():
         if d['id']==disease_id:return d
     raise HTTPException(404,'Unknown disease ID.')
-@app.post('/validate')
+@app.post('/validate',response_model=schemas.Validation,response_model_exclude_unset=True)
 async def validate(image:UploadFile=File(...)):
     raw=await read_image(image)
     try: ok,msg,checks=await run_in_threadpool(lambda:quality(decode(raw)));return {'accepted':ok,'message':msg,'checks':checks,'leaf_verified':False}
     except ValueError as e:raise HTTPException(422,str(e))
-@app.post('/predict')
+@app.post('/predict',response_model=schemas.Prediction,response_model_exclude_unset=True)
 async def diagnosis(image:UploadFile=File(...),crop:str=Form('Auto')):
     raw=await read_image(image)
     try:return await run_in_threadpool(predict,raw,crop)
@@ -44,7 +45,7 @@ async def diagnosis(image:UploadFile=File(...),crop:str=Form('Auto')):
 class Feedback(BaseModel):
     prediction_id:str|None=Field(default=None,max_length=80)
     message:str=Field(min_length=1,max_length=500)
-@app.post('/feedback')
+@app.post('/feedback',response_model=schemas.Receipt,response_model_exclude_unset=True)
 def feedback(body:Feedback):
     p=Path(os.getenv('AGRISENSE_FEEDBACK_DB',str(ROOT/'feedback.sqlite3')));p.parent.mkdir(parents=True,exist_ok=True)
     with sqlite3.connect(p) as conn:
@@ -79,7 +80,7 @@ def smoke(path):
         runner(path,key).infer(Image.new("RGB",(224,224)))
     return True
 
-@app.get("/ready")
+@app.get("/ready",response_model=schemas.Ready,response_model_exclude_unset=True)
 def ready():
     try:
         real=mode()=="real" and smoke(str(registry_path()))
@@ -90,11 +91,15 @@ def ready():
 def benchmarks()->list[dict]:
     return json.loads((ROOT/"benchmarks.json").read_text(encoding="utf8"))
 
-@app.post("/identify-crop")
-def identify(image:UploadFile):
+@app.post("/identify-crop",response_model=schemas.Routing,response_model_exclude_unset=True)
+async def identify(image:UploadFile):
+    raw=await read_image(image)
+    return await run_in_threadpool(route_image,raw)
+
+def route_image(raw):
     if mode()!="real": raise HTTPException(503,"Router unavailable in demo")
     try:
-        im=decode(image.file.read(MAX_BYTES+1))
+        im=decode(raw)
         if not quality(im)[0]: raise HTTPException(422,"Unsuitable image")
         path=str(registry_path())
         for key in ("leaf_gate","crop_router"):
@@ -104,6 +109,7 @@ def identify(image:UploadFile):
                 return dict(status="rejected")
         return dict(status="success",crop=label,confidence=p)
     except HTTPException: raise
+    except ValueError: raise HTTPException(422,"Invalid image or model output")
     except Exception: raise HTTPException(503,"Identification unavailable")
 
 # Keep static route last, after all API endpoints.

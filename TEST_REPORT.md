@@ -4,3 +4,6 @@ Python 3.10.8 on Windows. Run python -m pip install pytest httpx playwright then
 Run tests/browser.py with Edge and local demo servers on ports 8011 and 8511 in a test environment. It submits one feedback record. Passed mobile width, nav, sample scan, language retention, download, feedback, crop/search, connection controls, history persistence and deletion, desktop and Streamlit startup. No page errors observed.
 
 Outstanding tests include physical camera denial, full file/drop matrix, network timeout, printed PDF, populated research views, Streamlit uploads, actual model formats and public deployment. No training performed.
+
+## Render verification
+The Free service at https://agrisense-ctpo.onrender.com served the demo. Health and readiness confirmed zero models. Edge passed public sample analysis, language switching, download, history, manual reconnect, crop/search and 375px width checks on the first release. Local API coverage now includes three file types, corrupt and oversized requests, feedback validation, localized records and routing availability. 12 passed, optional TorchScript skipped.

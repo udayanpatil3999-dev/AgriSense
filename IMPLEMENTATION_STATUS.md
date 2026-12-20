@@ -7,3 +7,9 @@
 - [ ] Fully typed API, full benchmark charts, Grad-CAM overlay controls and extended QA
 - [ ] Validate training scripts, model and content release gates
 - [ ] Verify hosted apps and continuous deployment
+
+## Release notes
+- [x] Render Free website and API verified on first release
+- [x] Disease names and signs in three languages, national production statistics, licensed Indian field images
+- [x] API response schemas, metric comparison filters, loss curves and heatmap display code
+- [ ] Expert review and condition-specific regional management, disease reference photos and real-model validation
