@@ -33,7 +33,7 @@ with library:
     for d in diseases():
         if q.lower() in str(d).lower():
             with st.expander(t[d["crop"]]+" · "+d["names"][language]):
-                st.write(d["signs"][language],d["organic"] if language=="en" else t["care"],d["prevention"] if language=="en" else t["prevent"],d["source"])
+                st.write(d["signs"][language],*d["care"][language],d["source"])
 with research:
     try: st.json(model_inventory())
     except Exception: st.error(t["offline"])

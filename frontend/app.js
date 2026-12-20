@@ -13,7 +13,7 @@ function update(){
 }
 function guide(d){
  const box=document.createElement('div')
- box.textContent=t.guide+' · '+(d.signs?.[$('lang').value]||d.symptoms)+' · '+($('lang').value==='en'?d.organic+' '+d.prevention:t.care+' '+t.prevent)
+ box.textContent=t.guide+' · '+(d.signs?.[$('lang').value]||d.symptoms)+' · '+(d.care?.[$('lang').value]?.join(' · ')||t.care+' '+t.prevent)
  const a=document.createElement('a');a.href=d.source;a.textContent=' ↗'
  if(a.protocol==='https:')box.append(a)
  return box
@@ -47,7 +47,7 @@ function render(){
  }
 }
 async function json(url,opts={}){
- const res=await fetch(url,{...opts,redirect:'error',signal:AbortSignal.timeout(35000)})
+ const res=await fetch(url,{...opts,redirect:'error',signal:AbortSignal.timeout(opts.method==='POST'?35000:90000)})
  if(!res.ok)throw Error(res.status)
  return res.json()
 }
@@ -55,7 +55,7 @@ function clearResult(){rev++;current=null;busy=false;$('result').hidden=true;tex
 async function connect(value,test=false){
  const n=test?connection:++connection
  if(!test){api='';clearResult()}
- text('check',t.busy)
+ text('check',t.busy);if(!test)text('state',t.busy)
  try{
  const u=new URL(value)
  if(u.protocol!=='https:'&&!(u.protocol==='http:'&&['localhost','127.0.0.1'].includes(u.hostname)))throw Error()
@@ -64,7 +64,7 @@ async function connect(value,test=false){
  if(!r.ready||h.mode!==r.mode||!Array.isArray(d)||!Array.isArray(b))throw Error()
  text('check',t.online)
  if(!test){api=u.origin;mode=h.mode;ds=d;rows=b;drawFilters();render()}
- }catch{if(n===connection)text('check',t.offline)}
+ }catch{if(n===connection){text('check',t.offline);update()}}
 }
 function choose(f){
  clearResult();file=null;URL.revokeObjectURL($('preview').src);$('preview').hidden=true

@@ -22,6 +22,20 @@
       "en": "No obvious symptoms in the visible leaf.",
       "mr": "लक्षणे दिसत नाहीत",
       "hi": "लक्षण नहीं दिखते"
+    },
+    "care": {
+      "en": [
+        "Maintain balanced nutrition and inspect regularly.",
+        "Use clean seed and monitor the field."
+      ],
+      "mr": [
+        "संतुलित पोषण व नियमित पाहणी",
+        "स्वच्छ बियाणे वापरा"
+      ],
+      "hi": [
+        "संतुलित पोषण और नियमित निरीक्षण",
+        "स्वच्छ बीज चुनें"
+      ]
     }
   },
   {
@@ -47,6 +61,20 @@
       "en": "Angular water-soaked spots, dark veins and brown lesions.",
       "mr": "कोनीय ओलसर डाग आणि काळ्या शिरा",
       "hi": "कोणीय गीले धब्बे और काली नसें"
+    },
+    "care": {
+      "en": [
+        "Avoid working wet plants; manage infected residue.",
+        "Use resistant cultivars and clean seed. Rotate crops."
+      ],
+      "mr": [
+        "ओल्या पिकात काम टाळा व बाधित अवशेष हाताळा",
+        "प्रतिरोधक वाण, स्वच्छ बी व फेरपालट"
+      ],
+      "hi": [
+        "गीली फसल में काम न करें और संक्रमित अवशेष सँभालें",
+        "प्रतिरोधी किस्म, साफ बीज और फसल चक्र"
+      ]
     }
   },
   {
@@ -72,6 +100,20 @@
       "en": "Leaf curling, thickened veins and stunting.",
       "mr": "पाने वळतात, शिरा जाड होतात",
       "hi": "मुड़ी पत्तियाँ और मोटी नसें"
+    },
+    "care": {
+      "en": [
+        "Monitor whiteflies and remove volunteer hosts where appropriate.",
+        "Use tolerant cultivars and integrated whitefly management."
+      ],
+      "mr": [
+        "पांढरी माशी तपासा",
+        "सहनशील वाण व एकात्मिक कीड व्यवस्थापन"
+      ],
+      "hi": [
+        "सफेद मक्खी की निगरानी करें",
+        "सहनशील किस्म और समेकित कीट प्रबंधन"
+      ]
     }
   },
   {
@@ -97,6 +139,20 @@
       "en": "Brown concentric lesions that may merge.",
       "mr": "तपकिरी वर्तुळाकार डाग",
       "hi": "भूरे छल्लेदार धब्बे"
+    },
+    "care": {
+      "en": [
+        "Reduce stress and manage crop residue.",
+        "Rotate crops and maintain balanced fertility."
+      ],
+      "mr": [
+        "ताण कमी करा व अवशेष हाताळा",
+        "फेरपालट आणि संतुलित पोषण"
+      ],
+      "hi": [
+        "तनाव घटाएँ और अवशेष सँभालें",
+        "फसल चक्र और संतुलित पोषण"
+      ]
     }
   },
   {
@@ -122,6 +178,20 @@
       "en": "Brown to reddish leaf spots; overlaps with other leaf spots.",
       "mr": "लालसर तपकिरी डाग",
       "hi": "लाल भूरे धब्बे"
+    },
+    "care": {
+      "en": [
+        "Reduce leaf wetness and crop stress.",
+        "Scout and confirm ambiguous lesions."
+      ],
+      "mr": [
+        "पानांवरील ओलावा व ताण कमी करा",
+        "डागांचे कारण तपासा"
+      ],
+      "hi": [
+        "पत्तियों का गीलापन और तनाव घटाएँ",
+        "धब्बों का कारण जाँचें"
+      ]
     }
   },
   {
@@ -147,6 +217,20 @@
       "en": "Angular spots with pale or grey fungal growth.",
       "mr": "कोनीय डाग व राखाडी वाढ",
       "hi": "कोणीय धब्बे और धूसर परत"
+    },
+    "care": {
+      "en": [
+        "Improve airflow and monitor humid areas.",
+        "Use locally recommended cultivars and crop sanitation."
+      ],
+      "mr": [
+        "हवा खेळती ठेवा व दमट भाग तपासा",
+        "स्थानिक शिफारशीचे वाण व स्वच्छता"
+      ],
+      "hi": [
+        "हवा का संचार रखें और नम भाग जाँचें",
+        "स्थानीय अनुशंसित किस्में और सफाई"
+      ]
     }
   },
   {
@@ -172,6 +256,20 @@
       "en": "Concentric rings on brown lesions, often in lower canopy.",
       "mr": "खालच्या पानांवर तपकिरी वलये",
       "hi": "निचली पत्तियों पर भूरे छल्ले"
+    },
+    "care": {
+      "en": [
+        "Manage canopy density and crop residue.",
+        "Scout lower canopy during wet conditions."
+      ],
+      "mr": [
+        "दाटी व अवशेष व्यवस्थापन करा",
+        "ओल्या हवेत खालची पाने तपासा"
+      ],
+      "hi": [
+        "घनत्व और अवशेष सँभालें",
+        "नम मौसम में निचली पत्तियाँ जाँचें"
+      ]
     }
   },
   {
@@ -197,6 +295,20 @@
       "en": "White powdery growth on foliage; confirm the cause.",
       "mr": "पांढरा भुसभुशीत थर",
       "hi": "सफेद चूर्ण जैसा आवरण"
+    },
+    "care": {
+      "en": [
+        "Improve ventilation and avoid excessive nitrogen.",
+        "Inspect leaves and confirm locally before treatment."
+      ],
+      "mr": [
+        "हवा खेळती ठेवा व जादा नत्र टाळा",
+        "उपचारापूर्वी स्थानिक तज्ज्ञांकडून खात्री करा"
+      ],
+      "hi": [
+        "हवा का संचार रखें और अधिक नाइट्रोजन से बचें",
+        "उपचार से पहले स्थानीय पुष्टि लें"
+      ]
     }
   },
   {
@@ -222,6 +334,20 @@
       "en": "Yellowing, wilt and possible vascular discoloration.",
       "mr": "पिवळेपणा व मर",
       "hi": "पीलापन और मुरझाना"
+    },
+    "care": {
+      "en": [
+        "Use sanitation and resistant cultivars.",
+        "Use clean planting material and manage infested soil."
+      ],
+      "mr": [
+        "स्वच्छता राखा व प्रतिरोधक वाण वापरा",
+        "निरोगी लागवड साहित्य वापरा"
+      ],
+      "hi": [
+        "सफाई रखें और प्रतिरोधी किस्में अपनाएँ",
+        "स्वस्थ रोपण सामग्री चुनें"
+      ]
     }
   },
   {
@@ -247,6 +373,20 @@
       "en": "Interveinal yellowing and necrosis; wilt.",
       "mr": "शिरांमधील भाग पिवळा पडतो व वाळतो",
       "hi": "नसों के बीच पीलापन और सूखना"
+    },
+    "care": {
+      "en": [
+        "Reduce plant stress and use tolerant cultivars.",
+        "Rotate where appropriate and confirm vascular symptoms."
+      ],
+      "mr": [
+        "ताण कमी करा व सहनशील वाण वापरा",
+        "फेरपालटाचा विचार करा व खोड तपासा"
+      ],
+      "hi": [
+        "तनाव घटाएँ और सहनशील किस्में चुनें",
+        "फसल चक्र पर विचार करें और तना जाँचें"
+      ]
     }
   },
   {
@@ -272,6 +412,20 @@
       "en": "Red or purple foliage; causes may include nutrient or environmental stress.",
       "mr": "लाल किंवा जांभळा रंग",
       "hi": "लाल या बैंगनी रंग"
+    },
+    "care": {
+      "en": [
+        "Review nutrition, irrigation and field conditions.",
+        "Use soil and tissue testing."
+      ],
+      "mr": [
+        "पोषण व सिंचन तपासा",
+        "माती व वनस्पती ऊतक परीक्षण करा"
+      ],
+      "hi": [
+        "पोषण और सिंचाई जाँचें",
+        "मिट्टी और पौधे के ऊतक की जाँच कराएँ"
+      ]
     }
   },
   {
@@ -297,6 +451,20 @@
       "en": "Irregular pale or green pattern; cause requires confirmation.",
       "mr": "अनियमित फिकट भाग",
       "hi": "अनियमित हल्के हिस्से"
+    },
+    "care": {
+      "en": [
+        "Inspect new growth and field distribution.",
+        "Check growing conditions and seek expert advice."
+      ],
+      "mr": [
+        "नवी वाढ व प्रसार तपासा",
+        "तज्ज्ञांचा सल्ला घ्या"
+      ],
+      "hi": [
+        "नई वृद्धि और फैलाव जाँचें",
+        "विशेषज्ञ की सलाह लें"
+      ]
     }
   },
   {
@@ -322,6 +490,20 @@
       "en": "Distorted or discolored foliage after possible exposure.",
       "mr": "विकृत पाने किंवा रंगबदल",
       "hi": "पत्ती का आकार या रंग बदलना"
+    },
+    "care": {
+      "en": [
+        "Avoid further exposure; document application history.",
+        "Prevent drift and follow application labels."
+      ],
+      "mr": [
+        "पुढील संपर्क टाळा व नोंद ठेवा",
+        "फवारणी भरकटू देऊ नका, लेबल पाळा"
+      ],
+      "hi": [
+        "आगे संपर्क रोकें और विवरण लिखें",
+        "छिड़काव का बहाव रोकें और लेबल मानें"
+      ]
     }
   },
   {
@@ -347,6 +529,20 @@
       "en": "Marginal yellowing or curling.",
       "mr": "कडा पिवळ्या किंवा वळलेल्या",
       "hi": "पीले या मुड़े किनारे"
+    },
+    "care": {
+      "en": [
+        "Scout for the insect and conserve natural enemies.",
+        "Monitor pests and use integrated pest management."
+      ],
+      "mr": [
+        "कीड तपासा व मित्रकीटक जपा",
+        "एकात्मिक कीड व्यवस्थापन करा"
+      ],
+      "hi": [
+        "कीट जाँचें और मित्र कीट बचाएँ",
+        "समेकित कीट प्रबंधन अपनाएँ"
+      ]
     }
   },
   {
@@ -372,6 +568,20 @@
       "en": "Colonies, curling or sticky honeydew.",
       "mr": "वसाहती व चिकट स्त्राव",
       "hi": "कीट समूह और चिपचिपा स्राव"
+    },
+    "care": {
+      "en": [
+        "Scout for the insect and conserve natural enemies.",
+        "Monitor pests and use integrated pest management."
+      ],
+      "mr": [
+        "कीड तपासा व मित्रकीटक जपा",
+        "एकात्मिक कीड व्यवस्थापन करा"
+      ],
+      "hi": [
+        "कीट जाँचें और मित्र कीट बचाएँ",
+        "समेकित कीट प्रबंधन अपनाएँ"
+      ]
     }
   },
   {
@@ -397,6 +607,20 @@
       "en": "Chewed foliage and holes.",
       "mr": "पाने कुरतडलेली व छिद्रे",
       "hi": "कटी पत्तियाँ और छेद"
+    },
+    "care": {
+      "en": [
+        "Scout for the insect and conserve natural enemies.",
+        "Monitor pests and use integrated pest management."
+      ],
+      "mr": [
+        "कीड तपासा व मित्रकीटक जपा",
+        "एकात्मिक कीड व्यवस्थापन करा"
+      ],
+      "hi": [
+        "कीट जाँचें और मित्र कीट बचाएँ",
+        "समेकित कीट प्रबंधन अपनाएँ"
+      ]
     }
   },
   {
@@ -422,6 +646,20 @@
       "en": "No obvious visible symptoms.",
       "mr": "लक्षणे दिसत नाहीत",
       "hi": "लक्षण नहीं दिखते"
+    },
+    "care": {
+      "en": [
+        "Continue regular monitoring.",
+        "Rotate crops and use clean seed."
+      ],
+      "mr": [
+        "नियमित पाहणी करा",
+        "फेरपालट व स्वच्छ बी"
+      ],
+      "hi": [
+        "नियमित निरीक्षण करें",
+        "फसल चक्र और साफ बीज"
+      ]
     }
   },
   {
@@ -447,6 +685,20 @@
       "en": "Angular lesions and yellow halos.",
       "mr": "पिवळ्या कडेचे कोनीय डाग",
       "hi": "पीले घेरे वाले कोणीय धब्बे"
+    },
+    "care": {
+      "en": [
+        "Avoid working in wet foliage.",
+        "Use clean seed and tolerant cultivars."
+      ],
+      "mr": [
+        "ओल्या पानांत काम टाळा",
+        "स्वच्छ बी व सहनशील वाण"
+      ],
+      "hi": [
+        "गीली पत्तियों में काम न करें",
+        "साफ बीज और सहनशील किस्म"
+      ]
     }
   },
   {
@@ -472,6 +724,20 @@
       "en": "Small raised lesions with yellow halos.",
       "mr": "पिवळ्या कडेचे उंचवटे",
       "hi": "पीले घेरे वाले उभार"
+    },
+    "care": {
+      "en": [
+        "Manage infected residues.",
+        "Use resistant cultivars and clean seed."
+      ],
+      "mr": [
+        "बाधित अवशेष हाताळा",
+        "प्रतिरोधक वाण व स्वच्छ बी"
+      ],
+      "hi": [
+        "संक्रमित अवशेष सँभालें",
+        "प्रतिरोधी किस्म और साफ बीज"
+      ]
     }
   },
   {
@@ -497,6 +763,20 @@
       "en": "Bronze to purple discoloration of exposed leaves.",
       "mr": "उघड्या पानांवर तांबूस जांभळा रंग",
       "hi": "ऊपरी पत्तियों पर तांबई बैंगनी रंग"
+    },
+    "care": {
+      "en": [
+        "Manage residue and reduce plant stress.",
+        "Use clean seed and rotate crops."
+      ],
+      "mr": [
+        "अवशेष हाताळा व ताण कमी करा",
+        "स्वच्छ बी व फेरपालट"
+      ],
+      "hi": [
+        "अवशेष सँभालें और तनाव घटाएँ",
+        "साफ बीज और फसल चक्र"
+      ]
     }
   },
   {
@@ -522,6 +802,20 @@
       "en": "Pale yellow spots and grey growth beneath leaves.",
       "mr": "पिवळे डाग व खाली राखाडी थर",
       "hi": "पीले धब्बे और नीचे धूसर परत"
+    },
+    "care": {
+      "en": [
+        "Scout humid areas and manage residue.",
+        "Plant clean seed and tolerant varieties."
+      ],
+      "mr": [
+        "दमट भाग तपासा व अवशेष हाताळा",
+        "स्वच्छ बी व सहनशील वाण"
+      ],
+      "hi": [
+        "नम भाग जाँचें और अवशेष सँभालें",
+        "साफ बीज और सहनशील किस्म"
+      ]
     }
   },
   {
@@ -547,6 +841,20 @@
       "en": "Round grey-centered spots with dark margins.",
       "mr": "राखाडी मध्य व गडद कडा",
       "hi": "धूसर केंद्र और गहरा किनारा"
+    },
+    "care": {
+      "en": [
+        "Rotate and manage residue.",
+        "Choose resistant cultivars and clean seed."
+      ],
+      "mr": [
+        "फेरपालट व अवशेष व्यवस्थापन करा",
+        "प्रतिरोधक वाण व स्वच्छ बी"
+      ],
+      "hi": [
+        "फसल बदलें और अवशेष सँभालें",
+        "प्रतिरोधी किस्म और साफ बीज"
+      ]
     }
   },
   {
@@ -572,6 +880,20 @@
       "en": "Small tan or brown lesions with pustules beneath leaves.",
       "mr": "पानाखाली लहान तपकिरी फोड",
       "hi": "पत्ती के नीचे छोटे भूरे उभार"
+    },
+    "care": {
+      "en": [
+        "Scout undersides; contact extension promptly.",
+        "Monitor local alerts and disease spread."
+      ],
+      "mr": [
+        "पानांची खालची बाजू तपासा व कृषी अधिकाऱ्यांना कळवा",
+        "स्थानिक इशारे व प्रसार तपासा"
+      ],
+      "hi": [
+        "पत्ती के नीचे देखें और कृषि अधिकारी को तुरंत बताएँ",
+        "स्थानीय चेतावनी और फैलाव पर ध्यान दें"
+      ]
     }
   },
   {
@@ -597,6 +919,20 @@
       "en": "Small brown spots and yellowing, often lower canopy.",
       "mr": "खालील पाने पिवळी व तपकिरी ठिपके",
       "hi": "निचली पत्तियों पर भूरे धब्बे और पीलापन"
+    },
+    "care": {
+      "en": [
+        "Manage crop residue.",
+        "Rotate and scout early."
+      ],
+      "mr": [
+        "अवशेष हाताळा",
+        "फेरपालट व लवकर पाहणी"
+      ],
+      "hi": [
+        "अवशेष सँभालें",
+        "फसल चक्र और शुरुआती निरीक्षण"
+      ]
     }
   },
   {
@@ -622,6 +958,20 @@
       "en": "Brown concentric-ring lesions.",
       "mr": "तपकिरी वलये",
       "hi": "भूरे छल्ले"
+    },
+    "care": {
+      "en": [
+        "Reduce prolonged leaf wetness where feasible.",
+        "Rotate and scout the lower canopy."
+      ],
+      "mr": [
+        "पाने दीर्घकाळ ओली राहू देऊ नका",
+        "फेरपालट व खालची पाने तपासा"
+      ],
+      "hi": [
+        "पत्तियाँ देर तक गीली न रहने दें",
+        "फसल चक्र और निचली पत्तियों की जाँच"
+      ]
     }
   },
   {
@@ -647,6 +997,20 @@
       "en": "White powder-like fungal growth.",
       "mr": "पांढरा भुकटीसारखा थर",
       "hi": "सफेद चूर्ण जैसी परत"
+    },
+    "care": {
+      "en": [
+        "Scout and manage canopy conditions.",
+        "Use tolerant cultivars if available."
+      ],
+      "mr": [
+        "पानांची दाटी तपासा",
+        "उपलब्ध असल्यास सहनशील वाण वापरा"
+      ],
+      "hi": [
+        "पत्तियों का घनत्व जाँचें",
+        "उपलब्ध हो तो सहनशील किस्म चुनें"
+      ]
     }
   },
   {
@@ -672,6 +1036,20 @@
       "en": "Mottled, distorted or wrinkled leaves.",
       "mr": "चट्टे व सुरकुतलेली पाने",
       "hi": "चितकबरी और झुर्रीदार पत्तियाँ"
+    },
+    "care": {
+      "en": [
+        "Scout for vectors and confirm viral cause.",
+        "Use clean seed where applicable and locally recommended vector management."
+      ],
+      "mr": [
+        "वाहक कीड तपासा व विषाणूची खात्री करा",
+        "स्वच्छ बी व स्थानिक शिफारशीनुसार वाहक नियंत्रण"
+      ],
+      "hi": [
+        "वाहक कीट जाँचें और वायरस की पुष्टि करें",
+        "साफ बीज और स्थानीय सलाह से वाहक नियंत्रण"
+      ]
     }
   },
   {
@@ -697,6 +1075,20 @@
       "en": "Bright yellow and green mosaic patches.",
       "mr": "पिवळे व हिरवे चट्टे",
       "hi": "पीले और हरे चकत्ते"
+    },
+    "care": {
+      "en": [
+        "Scout for vectors and confirm viral cause.",
+        "Use clean seed where applicable and locally recommended vector management."
+      ],
+      "mr": [
+        "वाहक कीड तपासा व विषाणूची खात्री करा",
+        "स्वच्छ बी व स्थानिक शिफारशीनुसार वाहक नियंत्रण"
+      ],
+      "hi": [
+        "वाहक कीट जाँचें और वायरस की पुष्टि करें",
+        "साफ बीज और स्थानीय सलाह से वाहक नियंत्रण"
+      ]
     }
   },
   {
@@ -722,6 +1114,20 @@
       "en": "Yellow or brown tissue along leaf veins.",
       "mr": "शिरांलगत पिवळे तपकिरी भाग",
       "hi": "नसों के पास पीले भूरे हिस्से"
+    },
+    "care": {
+      "en": [
+        "Scout for vectors and confirm viral cause.",
+        "Use clean seed where applicable and locally recommended vector management."
+      ],
+      "mr": [
+        "वाहक कीड तपासा व विषाणूची खात्री करा",
+        "स्वच्छ बी व स्थानिक शिफारशीनुसार वाहक नियंत्रण"
+      ],
+      "hi": [
+        "वाहक कीट जाँचें और वायरस की पुष्टि करें",
+        "साफ बीज और स्थानीय सलाह से वाहक नियंत्रण"
+      ]
     }
   },
   {
@@ -747,6 +1153,20 @@
       "en": "Interveinal chlorosis and necrosis; root confirmation needed.",
       "mr": "शिरांमध्ये पिवळेपणा, मुळे तपासा",
       "hi": "नसों के बीच पीलापन, जड़ें जाँचें"
+    },
+    "care": {
+      "en": [
+        "Improve drainage and reduce compaction.",
+        "Use tolerant varieties and locally recommended seed management."
+      ],
+      "mr": [
+        "निचरा सुधारा व माती घट्ट होणे कमी करा",
+        "सहनशील वाण व स्थानिक बी व्यवस्थापन"
+      ],
+      "hi": [
+        "जल निकास सुधारें और मिट्टी का दबाव घटाएँ",
+        "सहनशील किस्म और स्थानीय बीज प्रबंधन"
+      ]
     }
   },
   {
@@ -772,6 +1192,20 @@
       "en": "Marginal yellowing and browning, often older leaves.",
       "mr": "जुन्या पानांच्या कडा तपकिरी",
       "hi": "पुरानी पत्तियों के भूरे किनारे"
+    },
+    "care": {
+      "en": [
+        "Test soil and tissue before changing fertility.",
+        "Apply nutrients according to soil recommendations."
+      ],
+      "mr": [
+        "माती व ऊतक परीक्षण करा",
+        "परीक्षणानुसार पोषण द्या"
+      ],
+      "hi": [
+        "मिट्टी और ऊतक परीक्षण कराएँ",
+        "जाँच के अनुसार पोषण दें"
+      ]
     }
   },
   {
@@ -797,6 +1231,20 @@
       "en": "Chewed leaves and defoliation.",
       "mr": "कुरतडलेली पाने व पानगळ",
       "hi": "कटी पत्तियाँ और पर्णपात"
+    },
+    "care": {
+      "en": [
+        "Scout larvae and conserve natural enemies.",
+        "Monitor defoliation and use integrated pest management."
+      ],
+      "mr": [
+        "अळ्या तपासा व मित्रकीटक जपा",
+        "पानगळ तपासा व एकात्मिक व्यवस्थापन करा"
+      ],
+      "hi": [
+        "इल्लियाँ जाँचें और मित्र कीट बचाएँ",
+        "पत्ती क्षति जाँचें और समेकित प्रबंधन अपनाएँ"
+      ]
     }
   },
   {
@@ -822,6 +1270,20 @@
       "en": "Dry or necrotic foliage; cause not established.",
       "mr": "कारण अनिश्चित",
       "hi": "कारण अनिश्चित"
+    },
+    "care": {
+      "en": [
+        "Check moisture, roots and field pattern.",
+        "Monitor water and soil conditions."
+      ],
+      "mr": [
+        "ओलावा व मुळे तपासा",
+        "पाणी व मातीची स्थिती पाहा"
+      ],
+      "hi": [
+        "नमी और जड़ें जाँचें",
+        "पानी और मिट्टी की स्थिति देखें"
+      ]
     }
   }
 ]

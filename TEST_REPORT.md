@@ -7,3 +7,5 @@ Outstanding tests include physical camera denial, full file/drop matrix, network
 
 ## Render verification
 The Free service at https://agrisense-ctpo.onrender.com served the demo. Health and readiness confirmed zero models. Edge passed public sample analysis, language switching, download, history, manual reconnect, crop/search and 375px width checks on the first release. Local API coverage now includes three file types, corrupt and oversized requests, feedback validation, localized records and routing availability. 12 passed, optional TorchScript skipped.
+
+Release dadb8cb on Render Free passed both live Edge scripts. The extended suite exercised 33 library results in each locale at 375px, broken image recovery, drag-and-drop of the licensed soybean field photograph, a labelled synthetic result, Grad-CAM absence, PDF generation and clear. Reproduce with python tests/extended_browser.py https://agrisense-ctpo.onrender.com. Physical camera behavior still needs a mobile device. GitHub Actions passed, but automatic deployment was blocked by missing GitHub App repository access and this release was deployed manually.
