@@ -59,5 +59,8 @@
   "faq": "Can I use the score to choose a treatment?",
   "answer": "No. The demo uses image bytes to select an example. It cannot identify disease.",
   "field": "Field photo",
-  "companion": "Open research app ↗"
+  "companion": "Open research app ↗",
+  "compare": "Compare with",
+  "agent": "Possible agent or group",
+  "Oomycete": "Oomycete"
 }

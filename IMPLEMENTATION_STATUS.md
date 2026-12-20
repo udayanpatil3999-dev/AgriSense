@@ -1,20 +1,15 @@
-# AgriSense implementation
-- [x] Audit and local original snapshot
-- [x] Local connected demo, 33 candidate records, localized controls, history and reports
-- [x] Python and browser smoke tests
-- [x] Manual scripts, CI and Render configuration
-- [ ] Full regional content, verified statistics, pathology fields and licensed photography
-- [ ] Fully typed API, full benchmark charts, Grad-CAM overlay controls and extended QA
-- [ ] Validate training scripts, model and content release gates
-- [ ] Verify hosted apps and continuous deployment
+# AgriSense implementation checklist
 
-## Release notes
-- [x] Render Free website and API verified on first release
-- [x] Disease names and signs in three languages, national production statistics, licensed Indian field images
-- [x] API response schemas, metric comparison filters, loss curves and heatmap display code
-- [ ] Expert review and condition-specific regional management, disease reference photos and real-model validation
-
-- [x] Marathi and Hindi management and prevention drafts for all 33 records, awaiting expert review
-- [x] GitHub Actions and automatic Render deployment observed on f6ada06
-- [x] Live demo https://agrisense-ctpo.onrender.com
-- [ ] Separate Streamlit hosting and physical camera tests
+- [x] Preserve original distribution locally and existing GitHub history
+- [x] Public Render Free website, health, readiness, API docs and GitHub deployment
+- [x] Public Community Cloud companion and signed-out upload, download and localization checks
+- [x] English, Marathi and Hindi names, symptoms, management and prevention drafts for 33 categories
+- [x] Linked field comparisons, possible agents, review status, national production figures and Indian field photography
+- [x] Deterministic educational demo with quality checks, opt-in camera, history, JSON and printable web reports
+- [x] Manual training scripts, registry, model integration, benchmark import and display code
+- [x] Local pytest, browser smoke checks, simulated camera denial and upload fallback
+- [ ] Verify region-specific variety and cultivation profiles, detailed disease conditions and translations with agricultural experts
+- [ ] Obtain licensed and independently labelled disease photographs for each category
+- [ ] Physical device camera QA, full accessibility audit and cross-browser validation
+- [ ] Run training and evaluate real weights, calibration, Grad-CAM and field performance only with later authorization
+- [ ] Keep severity disabled until validated segmentation is available

@@ -36,7 +36,14 @@
         "संतुलित पोषण और नियमित निरीक्षण",
         "स्वच्छ बीज चुनें"
       ]
-    }
+    },
+    "possible_agent": null,
+    "field_checks": {
+      "en": "Absence of visible damage does not exclude early infection.",
+      "mr": "दृश्य नुकसान नसले तरी सुरुवातीचा संसर्ग शक्य आहे.",
+      "hi": "दिखाई देने वाली क्षति के बिना भी शुरुआती संक्रमण संभव है।"
+    },
+    "compare": []
   },
   {
     "id": "cotton_bacterial_blight",
@@ -75,7 +82,17 @@
         "गीली फसल में काम न करें और संक्रमित अवशेष सँभालें",
         "प्रतिरोधी किस्म, साफ बीज और फसल चक्र"
       ]
-    }
+    },
+    "possible_agent": "Xanthomonas citri pv. malvacearum",
+    "field_checks": {
+      "en": "Check for extended leaf wetness and rain splash.",
+      "mr": "पाने दीर्घकाळ ओली होती का व पावसाचे थेंब उडाले का ते तपासा.",
+      "hi": "पत्तियों पर लंबे समय की नमी और बारिश के छींटे जाँचें।"
+    },
+    "compare": [
+      "cotton_alternaria",
+      "cotton_cercospora"
+    ]
   },
   {
     "id": "cotton_leaf_curl",
@@ -114,7 +131,17 @@
         "सफेद मक्खी की निगरानी करें",
         "सहनशील किस्म और समेकित कीट प्रबंधन"
       ]
-    }
+    },
+    "possible_agent": "Begomovirus spp.",
+    "field_checks": {
+      "en": "Check for whiteflies and similar symptoms on adjacent plants.",
+      "mr": "पांढरी माशी आणि शेजारील झाडांवरील लक्षणे पाहा.",
+      "hi": "सफेद मक्खी और आसपास के पौधों पर लक्षण देखें।"
+    },
+    "compare": [
+      "cotton_aphid",
+      "cotton_herbicide"
+    ]
   },
   {
     "id": "cotton_alternaria",
@@ -125,7 +152,7 @@
     "organic": "Reduce stress and manage crop residue.",
     "chemical": null,
     "prevention": "Rotate crops and maintain balanced fertility.",
-    "source": "https://agritech.tnau.ac.in/crop_protection/cotton_diseases/cotton_d6.html",
+    "source": "https://www.agritech.tnau.ac.in/crop_protection/cotton_diseases/cotton_d6.html",
     "image": "cotton.svg",
     "scope": "model_candidate",
     "review_status": "Unreviewed",
@@ -153,7 +180,17 @@
         "तनाव घटाएँ और अवशेष सँभालें",
         "फसल चक्र और संतुलित पोषण"
       ]
-    }
+    },
+    "possible_agent": "Alternaria macrospora",
+    "field_checks": {
+      "en": "Check for extended leaf wetness and rain splash.",
+      "mr": "पाने दीर्घकाळ ओली होती का व पावसाचे थेंब उडाले का ते तपासा.",
+      "hi": "पत्तियों पर लंबे समय की नमी और बारिश के छींटे जाँचें।"
+    },
+    "compare": [
+      "cotton_target_spot",
+      "cotton_cercospora"
+    ]
   },
   {
     "id": "cotton_cercospora",
@@ -192,7 +229,17 @@
         "पत्तियों का गीलापन और तनाव घटाएँ",
         "धब्बों का कारण जाँचें"
       ]
-    }
+    },
+    "possible_agent": "Cercospora spp.",
+    "field_checks": {
+      "en": "Check for extended leaf wetness and rain splash.",
+      "mr": "पाने दीर्घकाळ ओली होती का व पावसाचे थेंब उडाले का ते तपासा.",
+      "hi": "पत्तियों पर लंबे समय की नमी और बारिश के छींटे जाँचें।"
+    },
+    "compare": [
+      "cotton_alternaria",
+      "cotton_target_spot"
+    ]
   },
   {
     "id": "cotton_grey_mildew",
@@ -231,7 +278,16 @@
         "हवा का संचार रखें और नम भाग जाँचें",
         "स्थानीय अनुशंसित किस्में और सफाई"
       ]
-    }
+    },
+    "possible_agent": "Ramularia spp.",
+    "field_checks": {
+      "en": "Inspect shaded, humid areas in dense foliage.",
+      "mr": "दाट पानांतील दमट व सावलीचे भाग तपासा.",
+      "hi": "घनी पत्तियों में नम और छायादार हिस्से देखें।"
+    },
+    "compare": [
+      "cotton_powdery_mildew"
+    ]
   },
   {
     "id": "cotton_target_spot",
@@ -270,7 +326,17 @@
         "घनत्व और अवशेष सँभालें",
         "नम मौसम में निचली पत्तियाँ जाँचें"
       ]
-    }
+    },
+    "possible_agent": "Corynespora cassiicola",
+    "field_checks": {
+      "en": "Inspect shaded, humid areas in dense foliage.",
+      "mr": "दाट पानांतील दमट व सावलीचे भाग तपासा.",
+      "hi": "घनी पत्तियों में नम और छायादार हिस्से देखें।"
+    },
+    "compare": [
+      "cotton_alternaria",
+      "cotton_cercospora"
+    ]
   },
   {
     "id": "cotton_powdery_mildew",
@@ -309,7 +375,16 @@
         "हवा का संचार रखें और अधिक नाइट्रोजन से बचें",
         "उपचार से पहले स्थानीय पुष्टि लें"
       ]
-    }
+    },
+    "possible_agent": "Erysiphales",
+    "field_checks": {
+      "en": "Inspect shaded, humid areas in dense foliage.",
+      "mr": "दाट पानांतील दमट व सावलीचे भाग तपासा.",
+      "hi": "घनी पत्तियों में नम और छायादार हिस्से देखें।"
+    },
+    "compare": [
+      "cotton_grey_mildew"
+    ]
   },
   {
     "id": "cotton_fusarium_wilt",
@@ -348,7 +423,16 @@
         "सफाई रखें और प्रतिरोधी किस्में अपनाएँ",
         "स्वस्थ रोपण सामग्री चुनें"
       ]
-    }
+    },
+    "possible_agent": "Fusarium oxysporum f. sp. vasinfectum",
+    "field_checks": {
+      "en": "Inspect roots, drainage and stem tissue before attributing wilt to a pathogen.",
+      "mr": "मर रोग ठरवण्याआधी मुळे, निचरा आणि खोड तपासा.",
+      "hi": "उकठे का कारण तय करने से पहले जड़ें, जल निकास और तना जाँचें।"
+    },
+    "compare": [
+      "cotton_verticillium_wilt"
+    ]
   },
   {
     "id": "cotton_verticillium_wilt",
@@ -387,7 +471,16 @@
         "तनाव घटाएँ और सहनशील किस्में चुनें",
         "फसल चक्र पर विचार करें और तना जाँचें"
       ]
-    }
+    },
+    "possible_agent": "Verticillium dahliae",
+    "field_checks": {
+      "en": "Inspect roots, drainage and stem tissue before attributing wilt to a pathogen.",
+      "mr": "मर रोग ठरवण्याआधी मुळे, निचरा आणि खोड तपासा.",
+      "hi": "उकठे का कारण तय करने से पहले जड़ें, जल निकास और तना जाँचें।"
+    },
+    "compare": [
+      "cotton_fusarium_wilt"
+    ]
   },
   {
     "id": "cotton_leaf_reddening",
@@ -426,7 +519,17 @@
         "पोषण और सिंचाई जाँचें",
         "मिट्टी और पौधे के ऊतक की जाँच कराएँ"
       ]
-    }
+    },
+    "possible_agent": null,
+    "field_checks": {
+      "en": "Review moisture, nutrient history and the pattern across the field.",
+      "mr": "ओलावा, पोषण व शेतातील लक्षणांचा प्रसार तपासा.",
+      "hi": "नमी, पोषण का इतिहास और खेत में लक्षणों का फैलाव जाँचें।"
+    },
+    "compare": [
+      "cotton_jassid",
+      "cotton_verticillium_wilt"
+    ]
   },
   {
     "id": "cotton_variegation",
@@ -465,7 +568,17 @@
         "नई वृद्धि और फैलाव जाँचें",
         "विशेषज्ञ की सलाह लें"
       ]
-    }
+    },
+    "possible_agent": null,
+    "field_checks": {
+      "en": "Review moisture, nutrient history and the pattern across the field.",
+      "mr": "ओलावा, पोषण व शेतातील लक्षणांचा प्रसार तपासा.",
+      "hi": "नमी, पोषण का इतिहास और खेत में लक्षणों का फैलाव जाँचें।"
+    },
+    "compare": [
+      "cotton_herbicide",
+      "cotton_leaf_curl"
+    ]
   },
   {
     "id": "cotton_herbicide",
@@ -504,7 +617,17 @@
         "आगे संपर्क रोकें और विवरण लिखें",
         "छिड़काव का बहाव रोकें और लेबल मानें"
       ]
-    }
+    },
+    "possible_agent": null,
+    "field_checks": {
+      "en": "Compare the field edge with the spray path and recent exposure history.",
+      "mr": "शेताची कड व फवारणीचा मार्ग आणि नोंदी तपासा.",
+      "hi": "खेत की सीमा और छिड़काव का मार्ग व इतिहास मिलाएँ।"
+    },
+    "compare": [
+      "cotton_leaf_curl",
+      "cotton_variegation"
+    ]
   },
   {
     "id": "cotton_jassid",
@@ -543,7 +666,17 @@
         "कीट जाँचें और मित्र कीट बचाएँ",
         "समेकित कीट प्रबंधन अपनाएँ"
       ]
-    }
+    },
+    "possible_agent": null,
+    "field_checks": {
+      "en": "Look under leaves for insects, feeding marks and fresh injury.",
+      "mr": "पानाखाली कीड, खुणा व नवीन इजा तपासा.",
+      "hi": "पत्ती के नीचे कीट, खाने के निशान और नई क्षति देखें।"
+    },
+    "compare": [
+      "cotton_aphid",
+      "cotton_leaf_curl"
+    ]
   },
   {
     "id": "cotton_aphid",
@@ -582,7 +715,17 @@
         "कीट जाँचें और मित्र कीट बचाएँ",
         "समेकित कीट प्रबंधन अपनाएँ"
       ]
-    }
+    },
+    "possible_agent": null,
+    "field_checks": {
+      "en": "Look under leaves for insects, feeding marks and fresh injury.",
+      "mr": "पानाखाली कीड, खुणा व नवीन इजा तपासा.",
+      "hi": "पत्ती के नीचे कीट, खाने के निशान और नई क्षति देखें।"
+    },
+    "compare": [
+      "cotton_jassid",
+      "cotton_leaf_curl"
+    ]
   },
   {
     "id": "cotton_armyworm",
@@ -621,7 +764,16 @@
         "कीट जाँचें और मित्र कीट बचाएँ",
         "समेकित कीट प्रबंधन अपनाएँ"
       ]
-    }
+    },
+    "possible_agent": null,
+    "field_checks": {
+      "en": "Look under leaves for insects, feeding marks and fresh injury.",
+      "mr": "पानाखाली कीड, खुणा व नवीन इजा तपासा.",
+      "hi": "पत्ती के नीचे कीट, खाने के निशान और नई क्षति देखें।"
+    },
+    "compare": [
+      "cotton_target_spot"
+    ]
   },
   {
     "id": "soybean_healthy",
@@ -660,7 +812,14 @@
         "नियमित निरीक्षण करें",
         "फसल चक्र और साफ बीज"
       ]
-    }
+    },
+    "possible_agent": null,
+    "field_checks": {
+      "en": "Absence of visible damage does not exclude early infection.",
+      "mr": "दृश्य नुकसान नसले तरी सुरुवातीचा संसर्ग शक्य आहे.",
+      "hi": "दिखाई देने वाली क्षति के बिना भी शुरुआती संक्रमण संभव है।"
+    },
+    "compare": []
   },
   {
     "id": "soybean_bacterial_blight",
@@ -699,7 +858,17 @@
         "गीली पत्तियों में काम न करें",
         "साफ बीज और सहनशील किस्म"
       ]
-    }
+    },
+    "possible_agent": "Pseudomonas syringae pv. glycinea",
+    "field_checks": {
+      "en": "Check for extended leaf wetness and rain splash.",
+      "mr": "पाने दीर्घकाळ ओली होती का व पावसाचे थेंब उडाले का ते तपासा.",
+      "hi": "पत्तियों पर लंबे समय की नमी और बारिश के छींटे जाँचें।"
+    },
+    "compare": [
+      "soybean_bacterial_pustule",
+      "soybean_septoria"
+    ]
   },
   {
     "id": "soybean_bacterial_pustule",
@@ -738,7 +907,17 @@
         "संक्रमित अवशेष सँभालें",
         "प्रतिरोधी किस्म और साफ बीज"
       ]
-    }
+    },
+    "possible_agent": "Xanthomonas citri pv. glycines",
+    "field_checks": {
+      "en": "Check for extended leaf wetness and rain splash.",
+      "mr": "पाने दीर्घकाळ ओली होती का व पावसाचे थेंब उडाले का ते तपासा.",
+      "hi": "पत्तियों पर लंबे समय की नमी और बारिश के छींटे जाँचें।"
+    },
+    "compare": [
+      "soybean_bacterial_blight",
+      "soybean_rust"
+    ]
   },
   {
     "id": "soybean_cercospora",
@@ -777,13 +956,23 @@
         "अवशेष सँभालें और तनाव घटाएँ",
         "साफ बीज और फसल चक्र"
       ]
-    }
+    },
+    "possible_agent": "Cercospora spp.",
+    "field_checks": {
+      "en": "Check for extended leaf wetness and rain splash.",
+      "mr": "पाने दीर्घकाळ ओली होती का व पावसाचे थेंब उडाले का ते तपासा.",
+      "hi": "पत्तियों पर लंबे समय की नमी और बारिश के छींटे जाँचें।"
+    },
+    "compare": [
+      "soybean_septoria",
+      "soybean_frogeye"
+    ]
   },
   {
     "id": "soybean_downy_mildew",
     "crop": "Soybean",
     "name": "Downy mildew",
-    "type": "Fungal",
+    "type": "Oomycete",
     "symptoms": "Pale yellow spots and grey growth beneath leaves.",
     "organic": "Scout humid areas and manage residue.",
     "chemical": null,
@@ -816,7 +1005,17 @@
         "नम भाग जाँचें और अवशेष सँभालें",
         "साफ बीज और सहनशील किस्म"
       ]
-    }
+    },
+    "possible_agent": "Peronospora manshurica",
+    "field_checks": {
+      "en": "Cool, humid conditions can favour disease development.",
+      "mr": "थंड व दमट वातावरण अनुकूल ठरू शकते.",
+      "hi": "ठंडा और नम मौसम अनुकूल हो सकता है।"
+    },
+    "compare": [
+      "soybean_powdery_mildew",
+      "soybean_bacterial_pustule"
+    ]
   },
   {
     "id": "soybean_frogeye",
@@ -855,7 +1054,17 @@
         "फसल बदलें और अवशेष सँभालें",
         "प्रतिरोधी किस्म और साफ बीज"
       ]
-    }
+    },
+    "possible_agent": "Cercospora sojina",
+    "field_checks": {
+      "en": "Check for extended leaf wetness and rain splash.",
+      "mr": "पाने दीर्घकाळ ओली होती का व पावसाचे थेंब उडाले का ते तपासा.",
+      "hi": "पत्तियों पर लंबे समय की नमी और बारिश के छींटे जाँचें।"
+    },
+    "compare": [
+      "soybean_target_spot",
+      "soybean_septoria"
+    ]
   },
   {
     "id": "soybean_rust",
@@ -894,7 +1103,17 @@
         "पत्ती के नीचे देखें और कृषि अधिकारी को तुरंत बताएँ",
         "स्थानीय चेतावनी और फैलाव पर ध्यान दें"
       ]
-    }
+    },
+    "possible_agent": "Phakopsora pachyrhizi",
+    "field_checks": {
+      "en": "Check for extended leaf wetness and rain splash.",
+      "mr": "पाने दीर्घकाळ ओली होती का व पावसाचे थेंब उडाले का ते तपासा.",
+      "hi": "पत्तियों पर लंबे समय की नमी और बारिश के छींटे जाँचें।"
+    },
+    "compare": [
+      "soybean_bacterial_pustule",
+      "soybean_septoria"
+    ]
   },
   {
     "id": "soybean_septoria",
@@ -933,7 +1152,17 @@
         "अवशेष सँभालें",
         "फसल चक्र और शुरुआती निरीक्षण"
       ]
-    }
+    },
+    "possible_agent": "Septoria glycines",
+    "field_checks": {
+      "en": "Check for extended leaf wetness and rain splash.",
+      "mr": "पाने दीर्घकाळ ओली होती का व पावसाचे थेंब उडाले का ते तपासा.",
+      "hi": "पत्तियों पर लंबे समय की नमी और बारिश के छींटे जाँचें।"
+    },
+    "compare": [
+      "soybean_bacterial_blight",
+      "soybean_frogeye"
+    ]
   },
   {
     "id": "soybean_target_spot",
@@ -972,7 +1201,17 @@
         "पत्तियाँ देर तक गीली न रहने दें",
         "फसल चक्र और निचली पत्तियों की जाँच"
       ]
-    }
+    },
+    "possible_agent": "Corynespora cassiicola",
+    "field_checks": {
+      "en": "Inspect shaded, humid areas in dense foliage.",
+      "mr": "दाट पानांतील दमट व सावलीचे भाग तपासा.",
+      "hi": "घनी पत्तियों में नम और छायादार हिस्से देखें।"
+    },
+    "compare": [
+      "soybean_frogeye",
+      "soybean_septoria"
+    ]
   },
   {
     "id": "soybean_powdery_mildew",
@@ -1011,7 +1250,16 @@
         "पत्तियों का घनत्व जाँचें",
         "उपलब्ध हो तो सहनशील किस्म चुनें"
       ]
-    }
+    },
+    "possible_agent": "Erysiphales",
+    "field_checks": {
+      "en": "Inspect shaded, humid areas in dense foliage.",
+      "mr": "दाट पानांतील दमट व सावलीचे भाग तपासा.",
+      "hi": "घनी पत्तियों में नम और छायादार हिस्से देखें।"
+    },
+    "compare": [
+      "soybean_downy_mildew"
+    ]
   },
   {
     "id": "soybean_mosaic",
@@ -1050,7 +1298,17 @@
         "वाहक कीट जाँचें और वायरस की पुष्टि करें",
         "साफ बीज और स्थानीय सलाह से वाहक नियंत्रण"
       ]
-    }
+    },
+    "possible_agent": "Soybean mosaic virus",
+    "field_checks": {
+      "en": "Check for insect vectors and confirm with a diagnostic laboratory.",
+      "mr": "वाहक कीड तपासा व प्रयोगशाळेत खात्री करा.",
+      "hi": "वाहक कीट जाँचें और प्रयोगशाला में पुष्टि कराएँ।"
+    },
+    "compare": [
+      "soybean_yellow_mosaic",
+      "soybean_vein_necrosis"
+    ]
   },
   {
     "id": "soybean_yellow_mosaic",
@@ -1089,7 +1347,17 @@
         "वाहक कीट जाँचें और वायरस की पुष्टि करें",
         "साफ बीज और स्थानीय सलाह से वाहक नियंत्रण"
       ]
-    }
+    },
+    "possible_agent": "Begomovirus spp.",
+    "field_checks": {
+      "en": "Check for whiteflies and similar symptoms on adjacent plants.",
+      "mr": "पांढरी माशी आणि शेजारील झाडांवरील लक्षणे पाहा.",
+      "hi": "सफेद मक्खी और आसपास के पौधों पर लक्षण देखें।"
+    },
+    "compare": [
+      "soybean_mosaic",
+      "soybean_potassium"
+    ]
   },
   {
     "id": "soybean_vein_necrosis",
@@ -1128,7 +1396,17 @@
         "वाहक कीट जाँचें और वायरस की पुष्टि करें",
         "साफ बीज और स्थानीय सलाह से वाहक नियंत्रण"
       ]
-    }
+    },
+    "possible_agent": "Soybean vein necrosis virus",
+    "field_checks": {
+      "en": "Check for insect vectors and confirm with a diagnostic laboratory.",
+      "mr": "वाहक कीड तपासा व प्रयोगशाळेत खात्री करा.",
+      "hi": "वाहक कीट जाँचें और प्रयोगशाला में पुष्टि कराएँ।"
+    },
+    "compare": [
+      "soybean_mosaic",
+      "soybean_sds"
+    ]
   },
   {
     "id": "soybean_sds",
@@ -1139,7 +1417,7 @@
     "organic": "Improve drainage and reduce compaction.",
     "chemical": null,
     "prevention": "Use tolerant varieties and locally recommended seed management.",
-    "source": "https://content.ces.ncsu.edu/north-carolina-soybean-production-guide/soybean-disease-and-nematode-management",
+    "source": "https://extension.umn.edu/agriculture/crop-production/soybean/sudden-death-syndrome-on-soybean",
     "image": "soybean.svg",
     "scope": "model_candidate",
     "review_status": "Unreviewed",
@@ -1167,7 +1445,17 @@
         "जल निकास सुधारें और मिट्टी का दबाव घटाएँ",
         "सहनशील किस्म और स्थानीय बीज प्रबंधन"
       ]
-    }
+    },
+    "possible_agent": "Fusarium spp.",
+    "field_checks": {
+      "en": "Inspect roots, drainage and stem tissue before attributing wilt to a pathogen.",
+      "mr": "मर रोग ठरवण्याआधी मुळे, निचरा आणि खोड तपासा.",
+      "hi": "उकठे का कारण तय करने से पहले जड़ें, जल निकास और तना जाँचें।"
+    },
+    "compare": [
+      "soybean_potassium",
+      "soybean_dry_leaf"
+    ]
   },
   {
     "id": "soybean_potassium",
@@ -1206,7 +1494,17 @@
         "मिट्टी और ऊतक परीक्षण कराएँ",
         "जाँच के अनुसार पोषण दें"
       ]
-    }
+    },
+    "possible_agent": null,
+    "field_checks": {
+      "en": "Review moisture, nutrient history and the pattern across the field.",
+      "mr": "ओलावा, पोषण व शेतातील लक्षणांचा प्रसार तपासा.",
+      "hi": "नमी, पोषण का इतिहास और खेत में लक्षणों का फैलाव जाँचें।"
+    },
+    "compare": [
+      "soybean_sds",
+      "soybean_dry_leaf"
+    ]
   },
   {
     "id": "soybean_caterpillar",
@@ -1245,7 +1543,16 @@
         "इल्लियाँ जाँचें और मित्र कीट बचाएँ",
         "पत्ती क्षति जाँचें और समेकित प्रबंधन अपनाएँ"
       ]
-    }
+    },
+    "possible_agent": null,
+    "field_checks": {
+      "en": "Look under leaves for insects, feeding marks and fresh injury.",
+      "mr": "पानाखाली कीड, खुणा व नवीन इजा तपासा.",
+      "hi": "पत्ती के नीचे कीट, खाने के निशान और नई क्षति देखें।"
+    },
+    "compare": [
+      "soybean_dry_leaf"
+    ]
   },
   {
     "id": "soybean_dry_leaf",
@@ -1284,6 +1591,16 @@
         "नमी और जड़ें जाँचें",
         "पानी और मिट्टी की स्थिति देखें"
       ]
-    }
+    },
+    "possible_agent": null,
+    "field_checks": {
+      "en": "Review moisture, nutrient history and the pattern across the field.",
+      "mr": "ओलावा, पोषण व शेतातील लक्षणांचा प्रसार तपासा.",
+      "hi": "नमी, पोषण का इतिहास और खेत में लक्षणों का फैलाव जाँचें।"
+    },
+    "compare": [
+      "soybean_sds",
+      "soybean_potassium"
+    ]
   }
 ]

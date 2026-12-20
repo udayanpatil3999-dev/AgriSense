@@ -1,13 +1,18 @@
-# AgriSense local verification
-Python 3.10.8 on Windows. Run python -m pip install pytest httpx playwright then python -m pytest -q and node --check frontend/app.js. Seven passed and optional TorchScript test skipped (torch absent). Starlette emitted a client deprecation warning.
+# AgriSense verification
 
-Run tests/browser.py with Edge and local demo servers on ports 8011 and 8511 in a test environment. It submits one feedback record. Passed mobile width, nav, sample scan, language retention, download, feedback, crop/search, connection controls, history persistence and deletion, desktop and Streamlit startup. No page errors observed.
+## Public services
+- https://agrisense-ctpo.onrender.com · Render Free, Python API and static site. Observed automatic deployment after CI. /health reports demo and /ready reports models_ready false.
+- https://agrisense-research.streamlit.app/ · Streamlit Community Cloud, GitHub main, streamlit/app.py, Python 3.14.11 at initial deployment. Uses streamlit/requirements.txt and shared inference code.
 
-Outstanding tests include physical camera denial, full file/drop matrix, network timeout, printed PDF, populated research views, Streamlit uploads, actual model formats and public deployment. No training performed.
+## Executed tests
+Windows Python 3.10.8, pytest with Streamlit installed, 15 passed and one optional TorchScript test skipped because torch is absent. JavaScript syntax passed. Run python -m pytest -q and node --check frontend/app.js.
 
-## Render verification
-The Free service at https://agrisense-ctpo.onrender.com served the demo. Health and readiness confirmed zero models. Edge passed public sample analysis, language switching, download, history, manual reconnect, crop/search and 375px width checks on the first release. Local API coverage now includes three file types, corrupt and oversized requests, feedback validation, localized records and routing availability. 12 passed, optional TorchScript skipped.
+Edge Playwright tests (pip install playwright with Edge installed)
+- Set SITE to the Render origin and run python tests/browser.py for signed-out demo scan, navigation, JSON download, language changes, filters, manual connections and history. Without SITE this targets local servers on 8011 and 8511 and submits test feedback.
+- python tests/extended_browser.py https://agrisense-ctpo.onrender.com verified 375px layout, broken image handling, field photo drag-and-drop, synthetic soybean result, PDF generation and clear. The scanner uses a single request with check_quality=true after a slow duplicate upload was observed.
+- python -X utf8 tests/cloud_browser.py verified public access without owner login, field sample analysis, downloaded JSON contents, search from 33 records down to one, pending benchmarks, file upload, three languages and narrow viewport. The regression test checks report availability after each language switch.
+- Locally simulated camera permission denial and verified upload fallback without capturing a photo. Tested benchmark filters and loss chart using a temporary browser fixture and timeout recovery using an intercepted network request.
 
-Release dadb8cb on Render Free passed both live Edge scripts. The extended suite exercised 33 library results in each locale at 375px, broken image recovery, drag-and-drop of the licensed soybean field photograph, a labelled synthetic result, Grad-CAM absence, PDF generation and clear. Reproduce with python tests/extended_browser.py https://agrisense-ctpo.onrender.com. Physical camera behavior still needs a mobile device. GitHub Actions passed, but automatic deployment was blocked by missing GitHub App repository access and this release was deployed manually.
+## Limitations
+No actual camera capture or physical phone testing. Model training, production weights, Grad-CAM accuracy, field accuracy, clinical-style severity estimates and agricultural content approval are out of scope for these demo checks. No datasets or model weights were downloaded.
 
-Render automatically deployed f6ada06 after CI. All 33 entries served translated guidance. Live report download and history passed. A 15-second browser deadline failed for a field photo during slow uploads. Direct prediction succeeded in 10.34 seconds. The scanner now sends check_quality=true with one image upload. Local tests cover both accepted and low-resolution inputs (13 passed, one optional test skipped).

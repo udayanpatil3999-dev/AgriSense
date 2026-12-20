@@ -42,3 +42,10 @@ def test_single_upload_quality(client):
         assert response.status_code==status
         if status==200: assert response.json()['quality_checks']['width']==size
         else: assert 'disease' not in response.json()
+
+def test_guide_integrity(client):
+    records={d["id"]:d for d in client.get("/diseases").json()}
+    for key,d in records.items():
+        assert all(records[item]["crop"]==d["crop"] and item!=key for item in d["compare"])
+        for lang in ("en","mr","hi"):
+            assert d["field_checks"][lang] and len(d["care"][lang])==2

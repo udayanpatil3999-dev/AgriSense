@@ -14,6 +14,11 @@ function update(){
 function guide(d){
  const box=document.createElement('div')
  box.textContent=t.guide+' · '+(d.signs?.[$('lang').value]||d.symptoms)+' · '+(d.care?.[$('lang').value]?.join(' · ')||t.care+' '+t.prevent)
+ const lang=$('lang').value
+ for(const line of [d.possible_agent&&t.agent+' · '+d.possible_agent,d.field_checks?.[lang],
+    d.compare?.length?t.compare+' · '+d.compare.map(id=>ds.find(x=>x.id===id)?.names?.[lang]).join(', '):null]){
+    if(line){const p=document.createElement('p');p.textContent=line;box.append(p)}
+ }
  const a=document.createElement('a');a.href=d.source;a.textContent=' ↗'
  if(a.protocol==='https:')box.append(a)
  return box
@@ -104,7 +109,7 @@ $('go').onclick=async()=>{
 function save(data){
  const a=document.createElement('a');a.download='AgriSense.json';a.href=URL.createObjectURL(new Blob([JSON.stringify({title:document.title,data},null,2)],{type:'application/json'}));a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)
 }
-$('json').onclick=()=>save({summary:describe(current),id:current.prediction_id,notice:t.review,guide:$('advice').textContent})
+$('json').onclick=()=>save({summary:describe(current),id:current.prediction_id,notice:t.review,guide:$('advice').innerText,source:current.advisory?.source})
 $('print').onclick=()=>window.print()
 $('export').onclick=()=>save(historyRows)
 $('delete').onclick=()=>{if(confirm(t.delete)){historyRows=[];localStorage.removeItem('scans');lists()}}

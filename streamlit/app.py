@@ -27,6 +27,12 @@ def guide(d):
     st.write(d["signs"][lang])
     for line in d["care"][lang]:
         st.write("• " + line)
+    if d.get("possible_agent"):
+        st.write(t["agent"],"·",d["possible_agent"])
+    if d.get("field_checks"):
+        st.write(d["field_checks"][lang])
+    if d.get("compare"):
+        st.write(t["compare"],"·",", ".join(item["names"][lang] for item in diseases() if item["id"] in d["compare"]))
     st.caption(t["review"])
     st.write(d["source"])
 
