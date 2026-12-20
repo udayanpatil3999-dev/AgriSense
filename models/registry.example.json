@@ -1,0 +1,6 @@
+{"models": {
+  "leaf_gate": {"name":"Leaf gate","version":"1.0.0","format":"torchscript","path":"leaf_gate.pt","labels":["leaf","non_leaf"],"input_size":[224,224],"mean":[0.485,0.456,0.406],"std":[0.229,0.224,0.225],"threshold":0.8,"temperature":1.0,"metrics":{}},
+  "crop_router": {"name":"Crop router","version":"1.0.0","format":"torchscript","path":"crop_router.pt","labels":["Cotton","Soybean","Unsupported"],"input_size":[224,224],"mean":[0.485,0.456,0.406],"std":[0.229,0.224,0.225],"threshold":0.8,"temperature":1.0,"metrics":{}},
+  "cotton": {"name":"Cotton MobileNetV4","version":"1.0.0","format":"torchscript","path":"cotton.pt","labels":["cotton_healthy","cotton_bacterial_blight","cotton_leaf_curl"],"input_size":[224,224],"mean":[0.485,0.456,0.406],"std":[0.229,0.224,0.225],"threshold":0.7,"temperature":1.0,"metrics":{}},
+  "soybean": {"name":"Soybean MobileNetV4","version":"1.0.0","format":"torchscript","path":"soybean.pt","labels":["soybean_healthy","soybean_rust","soybean_frogeye"],"input_size":[224,224],"mean":[0.485,0.456,0.406],"std":[0.229,0.224,0.225],"threshold":0.7,"temperature":1.0,"metrics":{}}
+}}
