@@ -33,3 +33,12 @@ def test_upload(client,fmt):
 def test_limits(client):
     assert client.post('/predict',files={'image':('x',bytes(10485761))}).status_code==413
     assert client.post('/validate',files={'image':('x',b'bad')}).status_code==422
+
+def test_single_upload_quality(client):
+    for size,status in [(32,422),(256,200)]:
+        buf=io.BytesIO()
+        Image.effect_noise((size,size),45).convert('RGB').save(buf,'PNG')
+        response=client.post('/predict',files={'image':('leaf.png',buf.getvalue())},data={'check_quality':'true'})
+        assert response.status_code==status
+        if status==200: assert response.json()['quality_checks']['width']==size
+        else: assert 'disease' not in response.json()

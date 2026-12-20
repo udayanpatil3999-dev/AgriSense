@@ -37,9 +37,9 @@ async def validate(image:UploadFile=File(...)):
     try: ok,msg,checks=await run_in_threadpool(lambda:quality(decode(raw)));return {'accepted':ok,'message':msg,'checks':checks,'leaf_verified':False}
     except ValueError as e:raise HTTPException(422,str(e))
 @app.post('/predict',response_model=schemas.Prediction,response_model_exclude_unset=True)
-async def diagnosis(image:UploadFile=File(...),crop:str=Form('Auto')):
+async def diagnosis(image:UploadFile=File(...),crop:str=Form('Auto'),check_quality:bool=Form(False)):
     raw=await read_image(image)
-    try:return await run_in_threadpool(predict,raw,crop)
+    try:return await run_in_threadpool(predict,raw,crop,check_quality)
     except ValueError as e:raise HTTPException(422,str(e))
     except Exception:logging.exception('Prediction failed');raise HTTPException(503,'Prediction engine unavailable; no demo fallback was used.')
 class Feedback(BaseModel):

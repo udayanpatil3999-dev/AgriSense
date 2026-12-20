@@ -129,11 +129,16 @@ def model_inventory():
     cfg=read_registry(str(registry_path()))
     return [dict(crop=k.title(),name=m.get('name',k),version=m.get('version','unversioned'),format=m['format'],class_count=len(m['labels']),metrics=m.get('metrics',{})) for k,m in cfg['models'].items()]
 
-def predict(image:bytes,crop='Auto')->dict:
+def predict(image:bytes,crop='Auto',check_quality=False)->dict:
     start=time.perf_counter(); pid=str(uuid.uuid4())
     if crop not in ('Auto','Cotton','Soybean'): raise ValueError('Crop must be Auto, Cotton or Soybean.')
     im=decode(image); m=mode()
-    if m=='demo': out=demo_predict(image,crop)
+    if m=='demo':
+        if check_quality:
+            ok,msg,checks=quality(im)
+            if not ok: raise ValueError(msg)
+        out=demo_predict(image,crop)
+        if check_quality: out.update(quality_status=msg,quality_checks=checks)
     else:
         path=str(registry_path()); cfg=read_registry(path)['models']; ok,msg,checks=quality(im)
         def reject(reason,c=None,confidence=None): return dict(status='rejected',mode='real',crop=c,confidence=confidence,severity=None,notes=reason,quality_status=msg,quality_checks=checks)

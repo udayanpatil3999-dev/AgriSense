@@ -90,9 +90,7 @@ $('go').onclick=async()=>{
  clearResult();const n=rev;busy=true;update();text('message',t.busy)
  const body=new FormData();body.append('image',file,'leaf');body.append('crop',$('crop').value)
  try{
- const v=await json(api+'/validate',{method:'POST',body})
- if(n!==rev)return
- if(!v.accepted)throw Error(422)
+ body.append('check_quality','true')
  const r=await json(api+'/predict',{method:'POST',body})
  if(n!==rev)return
  if(r.mode!==mode)throw Error()

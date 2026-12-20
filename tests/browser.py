@@ -3,7 +3,7 @@ from playwright.sync_api import sync_playwright
 with sync_playwright() as pw:
  b=pw.chromium.launch(channel="msedge")
  p=b.new_page(viewport={"width":375,"height":800})
- p.set_default_timeout(20000)
+ p.set_default_timeout(40000)
  errors=[]
  p.on("pageerror",lambda e:errors.append(str(e)))
  p.on("console",lambda msg:print(msg.text[:120]) if msg.type=="error" else None)

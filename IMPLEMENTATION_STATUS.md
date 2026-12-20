@@ -13,3 +13,8 @@
 - [x] Disease names and signs in three languages, national production statistics, licensed Indian field images
 - [x] API response schemas, metric comparison filters, loss curves and heatmap display code
 - [ ] Expert review and condition-specific regional management, disease reference photos and real-model validation
+
+- [x] Marathi and Hindi management and prevention drafts for all 33 records, awaiting expert review
+- [x] GitHub Actions and automatic Render deployment observed on f6ada06
+- [x] Live demo https://agrisense-ctpo.onrender.com
+- [ ] Separate Streamlit hosting and physical camera tests

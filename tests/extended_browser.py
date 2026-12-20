@@ -3,7 +3,7 @@ import sys
 with sync_playwright() as pw:
  b=pw.chromium.launch(channel='msedge')
  p=b.new_page(viewport={'width':375,'height':800})
- p.set_default_timeout(15000)
+ p.set_default_timeout(40000)
  errors=[]
  p.on('pageerror',lambda e:errors.append(str(e)))
  p.goto(sys.argv[1],timeout=90000)

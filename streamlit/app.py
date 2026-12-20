@@ -20,7 +20,7 @@ with scan:
         key=(image.file_id,crop,mode())
         if st.button(t["go"]):
             st.session_state.pop("result",None)
-            try: st.session_state.result=(key,predict(image.getvalue(),crop))
+            try: st.session_state.result=(key,predict(image.getvalue(),crop,check_quality=True))
             except ValueError: st.error(t["invalid"])
             except Exception: st.error(t["offline"])
         if st.session_state.get("result",[None])[0]==key:
