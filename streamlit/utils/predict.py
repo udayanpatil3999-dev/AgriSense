@@ -114,7 +114,10 @@ class Runner:
                 a=cache['act']; g=a.grad; cam=(g.mean((2,3),keepdim=True)*a).sum(1).relu()[0].detach().cpu().numpy(); cam=(cam-cam.min())/(cam.max()-cam.min()+1e-8)
                 thumb=img.copy(); thumb.thumbnail((700,700)); mask=np.asarray(Image.fromarray((cam*255).astype('uint8')).resize(thumb.size,Image.Resampling.BILINEAR),dtype=np.float32)/255
                 rgb=np.asarray(thumb,dtype=np.float32); heat=np.stack([255*mask,130*(1-mask),255*(1-mask)],axis=-1); blended=np.uint8(np.clip(rgb*(1-.45*mask[...,None])+heat*(.45*mask[...,None]),0,255)); buf=io.BytesIO(); Image.fromarray(blended).save(buf,format='PNG')
-                return 'data:image/png;base64,'+base64.b64encode(buf.getvalue()).decode()
+                overlay='data:image/png;base64,'+base64.b64encode(buf.getvalue()).decode()
+                buf=io.BytesIO()
+                Image.fromarray(np.uint8(heat)).save(buf,format='PNG')
+                return overlay,'data:image/png;base64,'+base64.b64encode(buf.getvalue()).decode()
             finally: handle.remove(); self.model.zero_grad(set_to_none=True)
 
 @lru_cache(maxsize=12)
@@ -149,5 +152,5 @@ def predict(image:bytes,crop='Auto')->dict:
                         d=next(d for d in diseases() if d['id']==label); cam=None; extra=''
                         try: cam=r.gradcam(im,index)
                         except (ValueError,RuntimeError,AttributeError,KeyError): extra=' Grad-CAM could not be generated.'
-                        out=dict(status='success',mode='real',crop=found,disease=d['name'],disease_id=label,confidence=prob,crop_confidence=cp,leaf_confidence=lp,severity=None,model=cfg[key].get('name',key),model_version=cfg[key].get('version','unversioned'),advisory=d,gradcam=cam,notes='Preliminary model screening; confidence is not diagnostic certainty. Confirm before treatment.'+extra,quality_status=msg,quality_checks=checks)
+                        out=dict(status='success',mode='real',crop=found,disease=d['name'],disease_id=label,confidence=prob,crop_confidence=cp,leaf_confidence=lp,severity=None,model=cfg[key].get('name',key),model_version=cfg[key].get('version','unversioned'),advisory=d,gradcam=cam[0] if cam else None,heatmap=cam[1] if cam else None,notes='Preliminary model screening; confidence is not diagnostic certainty. Confirm before treatment.'+extra,quality_status=msg,quality_checks=checks)
     out.update(prediction_id=pid,inference_time_ms=round((time.perf_counter()-start)*1000,2)); return out

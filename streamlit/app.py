@@ -25,14 +25,15 @@ with scan:
             except Exception: st.error(t["offline"])
         if st.session_state.get("result",[None])[0]==key:
             r=st.session_state.result[1]
-            st.json({k:v for k,v in r.items() if k!="gradcam"})
+            st.json({k:v for k,v in r.items() if k not in ("gradcam","heatmap")})
+            if r.get("heatmap"): st.markdown("![Heatmap]("+r["heatmap"]+")")
             if r.get("gradcam"): st.markdown("![Grad-CAM]("+r["gradcam"]+")")
 with library:
     q=st.text_input(t["search"])
     for d in diseases():
         if q.lower() in str(d).lower():
-            with st.expander(t[d["crop"]]+" · "+d["name"]):
-                st.write(d["symptoms"],d["organic"],d["prevention"],d["source"])
+            with st.expander(t[d["crop"]]+" · "+d["names"][language]):
+                st.write(d["signs"][language],d["organic"] if language=="en" else t["care"],d["prevention"] if language=="en" else t["prevent"],d["source"])
 with research:
     try: st.json(model_inventory())
     except Exception: st.error(t["offline"])

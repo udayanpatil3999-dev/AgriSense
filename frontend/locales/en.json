@@ -40,5 +40,22 @@
   "privacy": "Use one well-lit leaf. If camera access fails, upload a photo. Images are processed without saving. History stays in this browser. Feedback is stored on the server.",
   "cam": "Grad-CAM shows attention, not infected area. Severity unavailable.",
   "cot": "Tamil Nadu • Winter irrigated cotton in Coimbatore is sown in August–September. Check local timing and monitor for jassids.",
-  "soy": "Grown in Madhya Pradesh and Maharashtra. Avoid waterlogging and monitor for mosaic symptoms."
+  "soy": "Grown in Madhya Pradesh and Maharashtra. Avoid waterlogging and monitor for mosaic symptoms.",
+  "Fungal": "Fungal",
+  "Viral": "Viral",
+  "Bacterial": "Bacterial",
+  "Insect Pests": "Insect pests",
+  "Healthy": "Healthy",
+  "Abiotic": "Abiotic",
+  "care": "Check nearby leaves and record changes. Confirm the cause before intervention.",
+  "prevent": "Inspect regularly and keep tools clean.",
+  "cotstat": "India 2023–24 · 325.22 lakh bales of 170 kg",
+  "soystat": "India 2023–24 · 130.62 lakh tonnes",
+  "accuracy": "Accuracy",
+  "coverage": "Coverage",
+  "rejection": "Rejection",
+  "cpu_ms": "CPU latency (ms)",
+  "missing": "Not measured",
+  "faq": "Can I use the score to choose a treatment?",
+  "answer": "No. The demo uses image bytes to select an example. It cannot identify disease."
 }

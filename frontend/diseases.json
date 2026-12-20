@@ -12,7 +12,17 @@
     "image": "cotton.svg",
     "scope": "model_candidate",
     "review_status": "Unreviewed",
-    "review_date": null
+    "review_date": null,
+    "names": {
+      "en": "Healthy",
+      "mr": "निरोगी",
+      "hi": "स्वस्थ"
+    },
+    "signs": {
+      "en": "No obvious symptoms in the visible leaf.",
+      "mr": "लक्षणे दिसत नाहीत",
+      "hi": "लक्षण नहीं दिखते"
+    }
   },
   {
     "id": "cotton_bacterial_blight",
@@ -27,7 +37,17 @@
     "image": "cotton.svg",
     "scope": "model_candidate",
     "review_status": "Unreviewed",
-    "review_date": null
+    "review_date": null,
+    "names": {
+      "en": "Bacterial blight",
+      "mr": "जिवाणू करपा",
+      "hi": "जीवाणु झुलसा"
+    },
+    "signs": {
+      "en": "Angular water-soaked spots, dark veins and brown lesions.",
+      "mr": "कोनीय ओलसर डाग आणि काळ्या शिरा",
+      "hi": "कोणीय गीले धब्बे और काली नसें"
+    }
   },
   {
     "id": "cotton_leaf_curl",
@@ -42,7 +62,17 @@
     "image": "cotton.svg",
     "scope": "model_candidate",
     "review_status": "Unreviewed",
-    "review_date": null
+    "review_date": null,
+    "names": {
+      "en": "Leaf curl disease",
+      "mr": "पाने गुंडाळणे",
+      "hi": "पत्ती कुंचन"
+    },
+    "signs": {
+      "en": "Leaf curling, thickened veins and stunting.",
+      "mr": "पाने वळतात, शिरा जाड होतात",
+      "hi": "मुड़ी पत्तियाँ और मोटी नसें"
+    }
   },
   {
     "id": "cotton_alternaria",
@@ -57,7 +87,17 @@
     "image": "cotton.svg",
     "scope": "model_candidate",
     "review_status": "Unreviewed",
-    "review_date": null
+    "review_date": null,
+    "names": {
+      "en": "Alternaria leaf spot",
+      "mr": "अल्टरनेरिया ठिपके",
+      "hi": "अल्टरनेरिया धब्बा"
+    },
+    "signs": {
+      "en": "Brown concentric lesions that may merge.",
+      "mr": "तपकिरी वर्तुळाकार डाग",
+      "hi": "भूरे छल्लेदार धब्बे"
+    }
   },
   {
     "id": "cotton_cercospora",
@@ -72,7 +112,17 @@
     "image": "cotton.svg",
     "scope": "model_candidate",
     "review_status": "Unreviewed",
-    "review_date": null
+    "review_date": null,
+    "names": {
+      "en": "Cercospora leaf spot",
+      "mr": "सर्कोस्पोरा ठिपके",
+      "hi": "सर्कोस्पोरा धब्बा"
+    },
+    "signs": {
+      "en": "Brown to reddish leaf spots; overlaps with other leaf spots.",
+      "mr": "लालसर तपकिरी डाग",
+      "hi": "लाल भूरे धब्बे"
+    }
   },
   {
     "id": "cotton_grey_mildew",
@@ -87,7 +137,17 @@
     "image": "cotton.svg",
     "scope": "model_candidate",
     "review_status": "Unreviewed",
-    "review_date": null
+    "review_date": null,
+    "names": {
+      "en": "Grey mildew",
+      "mr": "राखाडी बुरशी",
+      "hi": "धूसर फफूंदी"
+    },
+    "signs": {
+      "en": "Angular spots with pale or grey fungal growth.",
+      "mr": "कोनीय डाग व राखाडी वाढ",
+      "hi": "कोणीय धब्बे और धूसर परत"
+    }
   },
   {
     "id": "cotton_target_spot",
@@ -102,7 +162,17 @@
     "image": "cotton.svg",
     "scope": "model_candidate",
     "review_status": "Unreviewed",
-    "review_date": null
+    "review_date": null,
+    "names": {
+      "en": "Target spot",
+      "mr": "लक्ष्य ठिपके",
+      "hi": "लक्ष्य धब्बा"
+    },
+    "signs": {
+      "en": "Concentric rings on brown lesions, often in lower canopy.",
+      "mr": "खालच्या पानांवर तपकिरी वलये",
+      "hi": "निचली पत्तियों पर भूरे छल्ले"
+    }
   },
   {
     "id": "cotton_powdery_mildew",
@@ -117,7 +187,17 @@
     "image": "cotton.svg",
     "scope": "model_candidate",
     "review_status": "Unreviewed",
-    "review_date": null
+    "review_date": null,
+    "names": {
+      "en": "Powdery mildew",
+      "mr": "भुरी",
+      "hi": "चूर्णिल आसिता"
+    },
+    "signs": {
+      "en": "White powdery growth on foliage; confirm the cause.",
+      "mr": "पांढरा भुसभुशीत थर",
+      "hi": "सफेद चूर्ण जैसा आवरण"
+    }
   },
   {
     "id": "cotton_fusarium_wilt",
@@ -132,7 +212,17 @@
     "image": "cotton.svg",
     "scope": "model_candidate",
     "review_status": "Unreviewed",
-    "review_date": null
+    "review_date": null,
+    "names": {
+      "en": "Fusarium wilt symptoms",
+      "mr": "फ्युजेरियम मर लक्षणे",
+      "hi": "फ्यूजेरियम उकठा के संकेत"
+    },
+    "signs": {
+      "en": "Yellowing, wilt and possible vascular discoloration.",
+      "mr": "पिवळेपणा व मर",
+      "hi": "पीलापन और मुरझाना"
+    }
   },
   {
     "id": "cotton_verticillium_wilt",
@@ -147,7 +237,17 @@
     "image": "cotton.svg",
     "scope": "model_candidate",
     "review_status": "Unreviewed",
-    "review_date": null
+    "review_date": null,
+    "names": {
+      "en": "Verticillium wilt symptoms",
+      "mr": "व्हर्टिसिलियम मर लक्षणे",
+      "hi": "वर्टिसिलियम उकठा के संकेत"
+    },
+    "signs": {
+      "en": "Interveinal yellowing and necrosis; wilt.",
+      "mr": "शिरांमधील भाग पिवळा पडतो व वाळतो",
+      "hi": "नसों के बीच पीलापन और सूखना"
+    }
   },
   {
     "id": "cotton_leaf_reddening",
@@ -162,7 +262,17 @@
     "image": "cotton.svg",
     "scope": "model_candidate",
     "review_status": "Unreviewed",
-    "review_date": null
+    "review_date": null,
+    "names": {
+      "en": "Leaf reddening",
+      "mr": "पाने लाल होणे",
+      "hi": "पत्तियाँ लाल होना"
+    },
+    "signs": {
+      "en": "Red or purple foliage; causes may include nutrient or environmental stress.",
+      "mr": "लाल किंवा जांभळा रंग",
+      "hi": "लाल या बैंगनी रंग"
+    }
   },
   {
     "id": "cotton_variegation",
@@ -177,7 +287,17 @@
     "image": "cotton.svg",
     "scope": "model_candidate",
     "review_status": "Unreviewed",
-    "review_date": null
+    "review_date": null,
+    "names": {
+      "en": "Leaf variegation",
+      "mr": "पानांचा चट्टेदार रंग",
+      "hi": "चितकबरी पत्तियाँ"
+    },
+    "signs": {
+      "en": "Irregular pale or green pattern; cause requires confirmation.",
+      "mr": "अनियमित फिकट भाग",
+      "hi": "अनियमित हल्के हिस्से"
+    }
   },
   {
     "id": "cotton_herbicide",
@@ -192,7 +312,17 @@
     "image": "cotton.svg",
     "scope": "model_candidate",
     "review_status": "Unreviewed",
-    "review_date": null
+    "review_date": null,
+    "names": {
+      "en": "Herbicide injury",
+      "mr": "तणनाशकाची इजा",
+      "hi": "खरपतवारनाशी क्षति"
+    },
+    "signs": {
+      "en": "Distorted or discolored foliage after possible exposure.",
+      "mr": "विकृत पाने किंवा रंगबदल",
+      "hi": "पत्ती का आकार या रंग बदलना"
+    }
   },
   {
     "id": "cotton_jassid",
@@ -207,7 +337,17 @@
     "image": "cotton.svg",
     "scope": "model_candidate",
     "review_status": "Unreviewed",
-    "review_date": null
+    "review_date": null,
+    "names": {
+      "en": "Jassid damage",
+      "mr": "तुडतुड्यांचे नुकसान",
+      "hi": "हरा तेला क्षति"
+    },
+    "signs": {
+      "en": "Marginal yellowing or curling.",
+      "mr": "कडा पिवळ्या किंवा वळलेल्या",
+      "hi": "पीले या मुड़े किनारे"
+    }
   },
   {
     "id": "cotton_aphid",
@@ -222,7 +362,17 @@
     "image": "cotton.svg",
     "scope": "model_candidate",
     "review_status": "Unreviewed",
-    "review_date": null
+    "review_date": null,
+    "names": {
+      "en": "Aphid damage",
+      "mr": "मावा नुकसान",
+      "hi": "माहू क्षति"
+    },
+    "signs": {
+      "en": "Colonies, curling or sticky honeydew.",
+      "mr": "वसाहती व चिकट स्त्राव",
+      "hi": "कीट समूह और चिपचिपा स्राव"
+    }
   },
   {
     "id": "cotton_armyworm",
@@ -237,7 +387,17 @@
     "image": "cotton.svg",
     "scope": "model_candidate",
     "review_status": "Unreviewed",
-    "review_date": null
+    "review_date": null,
+    "names": {
+      "en": "Armyworm damage",
+      "mr": "लष्करी अळी",
+      "hi": "सैनिक सुंडी"
+    },
+    "signs": {
+      "en": "Chewed foliage and holes.",
+      "mr": "पाने कुरतडलेली व छिद्रे",
+      "hi": "कटी पत्तियाँ और छेद"
+    }
   },
   {
     "id": "soybean_healthy",
@@ -252,7 +412,17 @@
     "image": "soybean.svg",
     "scope": "model_candidate",
     "review_status": "Unreviewed",
-    "review_date": null
+    "review_date": null,
+    "names": {
+      "en": "Healthy",
+      "mr": "निरोगी",
+      "hi": "स्वस्थ"
+    },
+    "signs": {
+      "en": "No obvious visible symptoms.",
+      "mr": "लक्षणे दिसत नाहीत",
+      "hi": "लक्षण नहीं दिखते"
+    }
   },
   {
     "id": "soybean_bacterial_blight",
@@ -267,7 +437,17 @@
     "image": "soybean.svg",
     "scope": "model_candidate",
     "review_status": "Unreviewed",
-    "review_date": null
+    "review_date": null,
+    "names": {
+      "en": "Bacterial blight",
+      "mr": "जिवाणू करपा",
+      "hi": "जीवाणु झुलसा"
+    },
+    "signs": {
+      "en": "Angular lesions and yellow halos.",
+      "mr": "पिवळ्या कडेचे कोनीय डाग",
+      "hi": "पीले घेरे वाले कोणीय धब्बे"
+    }
   },
   {
     "id": "soybean_bacterial_pustule",
@@ -282,7 +462,17 @@
     "image": "soybean.svg",
     "scope": "model_candidate",
     "review_status": "Unreviewed",
-    "review_date": null
+    "review_date": null,
+    "names": {
+      "en": "Bacterial pustule",
+      "mr": "जिवाणू फोड",
+      "hi": "जीवाणु फुंसियाँ"
+    },
+    "signs": {
+      "en": "Small raised lesions with yellow halos.",
+      "mr": "पिवळ्या कडेचे उंचवटे",
+      "hi": "पीले घेरे वाले उभार"
+    }
   },
   {
     "id": "soybean_cercospora",
@@ -297,7 +487,17 @@
     "image": "soybean.svg",
     "scope": "model_candidate",
     "review_status": "Unreviewed",
-    "review_date": null
+    "review_date": null,
+    "names": {
+      "en": "Cercospora leaf blight",
+      "mr": "सर्कोस्पोरा करपा",
+      "hi": "सर्कोस्पोरा झुलसा"
+    },
+    "signs": {
+      "en": "Bronze to purple discoloration of exposed leaves.",
+      "mr": "उघड्या पानांवर तांबूस जांभळा रंग",
+      "hi": "ऊपरी पत्तियों पर तांबई बैंगनी रंग"
+    }
   },
   {
     "id": "soybean_downy_mildew",
@@ -312,7 +512,17 @@
     "image": "soybean.svg",
     "scope": "model_candidate",
     "review_status": "Unreviewed",
-    "review_date": null
+    "review_date": null,
+    "names": {
+      "en": "Downy mildew",
+      "mr": "केवडा",
+      "hi": "मृदुरोमिल आसिता"
+    },
+    "signs": {
+      "en": "Pale yellow spots and grey growth beneath leaves.",
+      "mr": "पिवळे डाग व खाली राखाडी थर",
+      "hi": "पीले धब्बे और नीचे धूसर परत"
+    }
   },
   {
     "id": "soybean_frogeye",
@@ -327,7 +537,17 @@
     "image": "soybean.svg",
     "scope": "model_candidate",
     "review_status": "Unreviewed",
-    "review_date": null
+    "review_date": null,
+    "names": {
+      "en": "Frogeye leaf spot",
+      "mr": "बेडूक डोळा ठिपके",
+      "hi": "मेंढक आँख धब्बा"
+    },
+    "signs": {
+      "en": "Round grey-centered spots with dark margins.",
+      "mr": "राखाडी मध्य व गडद कडा",
+      "hi": "धूसर केंद्र और गहरा किनारा"
+    }
   },
   {
     "id": "soybean_rust",
@@ -342,7 +562,17 @@
     "image": "soybean.svg",
     "scope": "model_candidate",
     "review_status": "Unreviewed",
-    "review_date": null
+    "review_date": null,
+    "names": {
+      "en": "Soybean rust",
+      "mr": "तांबेरा",
+      "hi": "रतुआ"
+    },
+    "signs": {
+      "en": "Small tan or brown lesions with pustules beneath leaves.",
+      "mr": "पानाखाली लहान तपकिरी फोड",
+      "hi": "पत्ती के नीचे छोटे भूरे उभार"
+    }
   },
   {
     "id": "soybean_septoria",
@@ -357,7 +587,17 @@
     "image": "soybean.svg",
     "scope": "model_candidate",
     "review_status": "Unreviewed",
-    "review_date": null
+    "review_date": null,
+    "names": {
+      "en": "Septoria brown spot",
+      "mr": "सेप्टोरिया तपकिरी ठिपके",
+      "hi": "सेप्टोरिया भूरा धब्बा"
+    },
+    "signs": {
+      "en": "Small brown spots and yellowing, often lower canopy.",
+      "mr": "खालील पाने पिवळी व तपकिरी ठिपके",
+      "hi": "निचली पत्तियों पर भूरे धब्बे और पीलापन"
+    }
   },
   {
     "id": "soybean_target_spot",
@@ -372,7 +612,17 @@
     "image": "soybean.svg",
     "scope": "model_candidate",
     "review_status": "Unreviewed",
-    "review_date": null
+    "review_date": null,
+    "names": {
+      "en": "Target spot",
+      "mr": "लक्ष्य ठिपके",
+      "hi": "लक्ष्य धब्बा"
+    },
+    "signs": {
+      "en": "Brown concentric-ring lesions.",
+      "mr": "तपकिरी वलये",
+      "hi": "भूरे छल्ले"
+    }
   },
   {
     "id": "soybean_powdery_mildew",
@@ -387,7 +637,17 @@
     "image": "soybean.svg",
     "scope": "model_candidate",
     "review_status": "Unreviewed",
-    "review_date": null
+    "review_date": null,
+    "names": {
+      "en": "Powdery mildew",
+      "mr": "भुरी",
+      "hi": "चूर्णिल आसिता"
+    },
+    "signs": {
+      "en": "White powder-like fungal growth.",
+      "mr": "पांढरा भुकटीसारखा थर",
+      "hi": "सफेद चूर्ण जैसी परत"
+    }
   },
   {
     "id": "soybean_mosaic",
@@ -402,7 +662,17 @@
     "image": "soybean.svg",
     "scope": "model_candidate",
     "review_status": "Unreviewed",
-    "review_date": null
+    "review_date": null,
+    "names": {
+      "en": "Soybean mosaic symptoms",
+      "mr": "मोझॅक लक्षणे",
+      "hi": "मोज़ेक के संकेत"
+    },
+    "signs": {
+      "en": "Mottled, distorted or wrinkled leaves.",
+      "mr": "चट्टे व सुरकुतलेली पाने",
+      "hi": "चितकबरी और झुर्रीदार पत्तियाँ"
+    }
   },
   {
     "id": "soybean_yellow_mosaic",
@@ -417,7 +687,17 @@
     "image": "soybean.svg",
     "scope": "model_candidate",
     "review_status": "Unreviewed",
-    "review_date": null
+    "review_date": null,
+    "names": {
+      "en": "Yellow mosaic disease",
+      "mr": "पिवळा मोझॅक",
+      "hi": "पीला मोज़ेक"
+    },
+    "signs": {
+      "en": "Bright yellow and green mosaic patches.",
+      "mr": "पिवळे व हिरवे चट्टे",
+      "hi": "पीले और हरे चकत्ते"
+    }
   },
   {
     "id": "soybean_vein_necrosis",
@@ -432,7 +712,17 @@
     "image": "soybean.svg",
     "scope": "model_candidate",
     "review_status": "Unreviewed",
-    "review_date": null
+    "review_date": null,
+    "names": {
+      "en": "Vein necrosis symptoms",
+      "mr": "शिरांलगत ऊतक मृत्यू",
+      "hi": "नसों के पास ऊतक क्षय"
+    },
+    "signs": {
+      "en": "Yellow or brown tissue along leaf veins.",
+      "mr": "शिरांलगत पिवळे तपकिरी भाग",
+      "hi": "नसों के पास पीले भूरे हिस्से"
+    }
   },
   {
     "id": "soybean_sds",
@@ -447,7 +737,17 @@
     "image": "soybean.svg",
     "scope": "model_candidate",
     "review_status": "Unreviewed",
-    "review_date": null
+    "review_date": null,
+    "names": {
+      "en": "Sudden death syndrome symptoms",
+      "mr": "अचानक मर लक्षणे",
+      "hi": "अचानक मृत्यु के संकेत"
+    },
+    "signs": {
+      "en": "Interveinal chlorosis and necrosis; root confirmation needed.",
+      "mr": "शिरांमध्ये पिवळेपणा, मुळे तपासा",
+      "hi": "नसों के बीच पीलापन, जड़ें जाँचें"
+    }
   },
   {
     "id": "soybean_potassium",
@@ -462,7 +762,17 @@
     "image": "soybean.svg",
     "scope": "model_candidate",
     "review_status": "Unreviewed",
-    "review_date": null
+    "review_date": null,
+    "names": {
+      "en": "Potassium deficiency",
+      "mr": "पालाश कमतरता",
+      "hi": "पोटाश की कमी"
+    },
+    "signs": {
+      "en": "Marginal yellowing and browning, often older leaves.",
+      "mr": "जुन्या पानांच्या कडा तपकिरी",
+      "hi": "पुरानी पत्तियों के भूरे किनारे"
+    }
   },
   {
     "id": "soybean_caterpillar",
@@ -477,7 +787,17 @@
     "image": "soybean.svg",
     "scope": "model_candidate",
     "review_status": "Unreviewed",
-    "review_date": null
+    "review_date": null,
+    "names": {
+      "en": "Caterpillar / semilooper damage",
+      "mr": "अळीचे नुकसान",
+      "hi": "इल्ली की क्षति"
+    },
+    "signs": {
+      "en": "Chewed leaves and defoliation.",
+      "mr": "कुरतडलेली पाने व पानगळ",
+      "hi": "कटी पत्तियाँ और पर्णपात"
+    }
   },
   {
     "id": "soybean_dry_leaf",
@@ -492,6 +812,16 @@
     "image": "soybean.svg",
     "scope": "model_candidate",
     "review_status": "Unreviewed",
-    "review_date": null
+    "review_date": null,
+    "names": {
+      "en": "Dry leaf / unspecified stress",
+      "mr": "वाळलेले पान",
+      "hi": "सूखी पत्ती"
+    },
+    "signs": {
+      "en": "Dry or necrotic foliage; cause not established.",
+      "mr": "कारण अनिश्चित",
+      "hi": "कारण अनिश्चित"
+    }
   }
 ]
